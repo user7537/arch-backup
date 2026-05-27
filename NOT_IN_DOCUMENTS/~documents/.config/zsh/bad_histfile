@@ -1,0 +1,1497 @@
+clear
+clea
+clear
+clear
+clear
+cleae
+clear
+this is fun?
+clea
+which $SHELL
+clear
+which $SHELL
+clear
+clear
+clea
+clear
+ okay this is good
+echo "THis is not funny"\\
+clear
+clear
+echo "no way"
+clear
+clear
+clear
+clear
+;rfecg;gcg;echo:q
+clear
+okay yeah
+clear
+clear
+clear
+clear
+clear
+clear
+clear
+clear
+echo "1"
+echo 2
+echo 3
+clear
+clear
+clear
+\
+
+clear
+echo 
+clear
+clear
+v
+clear
+yeah this works
+clear
+clear
+echo $ZDOTDIR
+.config/gtk-3.0/settings.ini
+v .config/gtk-3.0/settings.ini
+sudo nvim .config/gtk-3.0/settings.ini
+sudo rm .config/gtk-3.0/settings.ini
+clear
+fc-cache -fv
+clear
+brightnessctl set 1
+clear
+wifi
+v .config/shell/aliasrc
+sudo v .config/shell/aliasrc
+sudo nvim .config/shell/aliasrc
+nvim .config/shell/aliasrc
+nvim .config/shell/aliasrc
+wifi
+clear
+zdh
+zsh
+clear
+wifi
+clear
+v
+v .config/shell/aliasrc
+clear
+wifi
+zsh
+clear
+wifi
+clear
+libinput
+libinput list-devices 
+sudo libinput list-devices
+sudo libinput debug-tablet
+sudo libinput measure touch-size 
+sudo pacman -S xinput
+sudo pacman -S xorg-xinput
+xinput list
+xinput list 14
+xinput list-props 14
+xinput list-props 15
+xinput set-prop 15 "Coordinate Transformation Matrix" 0 1 0 -1 0 1 0 0 1
+clear
+libinput list-devices
+sudo libinput list-devices
+clear
+sudo pacman -S krita
+sudo pacman -Syu
+clear
+clear
+yay -S osu
+clear
+pacman -Q krita
+sudo pacman -S kirta
+sudo pacman -S krita
+clear
+sudo pacman -Sc
+clear
+clear
+yay -S appimagelauncher
+clear
+clear
+sudo pacman -Rns krita
+clear
+AppImageLauncher `fzf`
+clear
+btop
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+sudo pacman -S pipewire
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+clear
+xinput list
+xinput list-props
+xinput list-props 12
+xinput set-prop 15 "Coordinate Transformation Matrix" 0 1 0 -1 0 1 0 0 1
+xinput set-prop 12 "Coordinate Transformation Matrix" 0 1 0 -1 0 1 0 0 1
+libinput
+libinput debug-tablet
+sudo libinput debug-tablet
+sudo libinput debug-tablet
+sudo libinput list-devices
+clear
+man lf
+speaker-tets
+speaker-test
+sudo pacman -S alsa
+speaker-test
+xinput set-prop 15 "Coordinate Transformation Matrix" 0 1 0 -1 0 1 0 0 1
+clear
+wifi
+clear
+sudo pacman -Ss dmix
+v /etc/alsa/conf.d
+v /etc/alsa/conf.d/50-pipewire.conf
+sudo nvim /etc/alsa/conf.d/50-pipewire.conf
+cd 
+clear
+aplay -lL\
+sudo dmesg | grep -iE 'snd|sof'
+sudo fuser -v /dev/snd/*
+systemctl stop 482
+clear
+sudo v /etc/alsa/conf.d/50-pipewire.conf
+sudo nvim /etc/alsa/conf.d/50-pipewire.conf
+speaker-test
+ALSA lib pcm_dmix.c:1000:(snd_pcm_dmix_open) unable to open slave\
+
+clear
+pactl info
+systemctl --user status pipewire pipewire-pulse wireplumber\
+
+~/.asoundrc\
+
+v ~/.asoundrc\
+
+nvim ~/.asoundrc\
+
+systemctl --user restart pipewire pipewire-pulse wireplumber\
+
+clear
+speaker-test
+clear
+/etc/alsa
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+xinput set-prop 15 "Coordinate Transformation Matrix" 0 1 0 -1 0 1 0 0 1
+sudo pacman -S openvpn
+cp Downloads/protonvpn_config/jp-free-10.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-11.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-12.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-13.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-14.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-15.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-9.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-12.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-13.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-20.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-21.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-22.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-23.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-24.protonvpn.udp.ovpn /etc/openvpn/client
+sudo cp Downloads/protonvpn_config/jp-free-10.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-11.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-12.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-13.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-14.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-15.protonvpn.udp.ovpn Downloads/protonvpn_config/jp-free-9.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-12.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-13.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-20.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-21.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-22.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-23.protonvpn.udp.ovpn Downloads/protonvpn_config/us-free-24.protonvpn.udp.ovpn /etc/openvpn/client
+sudo openvpn /etc/openvpn/client/
+sudo openvpn /etc/openvpn/client//jp-free-10.protonvpn.udp.ovpn
+sudo openvpn /etc/openvpn/client/jp-free-10.protonvpn.udp.ovpn
+winetricks tabletinput=enable\
+
+clear
+sudo pacman -S winetricks
+winetricks tabletinput=enable\
+
+lsusb
+clear
+sudo openvpn /etc/openvpn/client//jp-free-10.protonvpn.udp.ovpn
+sudo pacman -S openvpn systemd-resolvconf\
+
+sudo ln -sf /usr/lib/systemd/resolvconf/update-resolv-conf /etc/openvpn/update-resolv-conf\
+
+sudo openvpn /etc/openvpn/client/jp-free-10.protonvpn.udp.ovpn\
+
+sudo nvim /etc/openvpn/update-resolv-conf
+sudo nvim /etc/openvpn/update-resolv-conf
+sudo openvpn /etc/openvpn/client/jp-free-10.protonvpn.udp.ovpn\
+
+sudo pacman -S openresolv\
+
+ls /etc/openvpn/update-resolv-conf\
+
+sudo openvpn /etc/openvpn/client/jp-free-10.protonvpn.udp.ovpn\
+
+ls /etc/openvpn/update-resolv-conf\
+
+ls /etc/openvpn/update-resolv-coNf\
+
+ls /etc/openvpn/\
+
+sudo ln -s /etc/resolvconf/update.d/openvpn /etc/openvpn/update-resolv-conf\
+
+rm /etc/openvpn/update-resolv-conf
+sudo rm /etc/openvpn/update-resolv-conf
+sudo ln -s /etc/resolvconf/update.d/openvpn /etc/openvpn/update-resolv-conf\
+
+sudo openvpn /etc/openvpn/client/jp-free-10.protonvpn.udp.ovpn\
+
+sudo nvim /etc/resolv.conf
+sudo nvim /etc/resolvconf.conf
+sudo ln -s /etc/resolv.conf /etc/openvpn/update-resolv-conf\
+
+sudo rm /etc/openvpn/update-resolv-conf
+sudo ln -s /etc/resolv.conf /etc/openvpn/update-resolv-conf\
+
+sudo openvpn /etc/openvpn/client/jp-free-10.protonvpn.udp.ovpn\
+
+sudo rm /etc/openvpn/update-resolv-conf\
+
+find / -name update-resolv-conf 2>/dev/null\
+
+pacman -Qs openresolv
+sudo curl -o /etc/openvpn/update-resolv-conf \\
+     https://raw.githubusercontent.com/alfredopalhares/openvpn-update-resolv-conf/master/update-resolv-conf.sh\
+
+sudo chmod +x /etc/openvpn/update-resolv-conf\
+
+script-security 2\
+
+sudo openvpn /etc/openvpn/client/jp-free-10.protonvpn.udp.ovpn\
+
+clear
+sudo pkill openvpn\
+
+sudo pkill openvpn\
+
+sudo pkill openvpn\
+
+sudo chattr -i /etc/resolv.conf\
+
+sudo rm /etc/openvpn/update-resolv-conf\
+
+sudo pacman -Rs openvpn openresolv\
+
+sudo pacman -S proton-vpn-gtk-app
+clear
+resolvectl status\
+
+resolvctl status\
+
+resolvectl status\
+
+clear
+cat /etc/resolv.conf\
+
+curl ifconfig.me\
+
+ls -l /etc/openvpn/update-resolv-conf\
+
+head /etc/openvpn/update-resolv-conf\
+
+cat /etc/resolv.conf\
+
+clear
+clear
+btop
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+clear
+clear
+sudo pacman -Rs openvpn openresolv\
+
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+clear
+clear
+zsh
+yay anki
+clear
+yay -S anki
+yay -S anki
+clear
+yay -Rns anki\
+
+rm -rf ~/.cache/yay/anki\
+
+paru -Rns anki\
+rm -rf ~/.cache/paru/clone/anki\
+
+paccache -rk1\
+
+tar --use-compress-program=unzstd -xvf Downloads/anki-launcher-25.07.5-linux.tar.zst
+fzf
+cd anki-launcher-25.07.5-linux
+./anki
+clear
+./anki
+clear
+anki
+ls
+cp anki.desktop /usr/share/applications
+sudo cp anki.desktop /usr/share/applications
+ls /usr/share/appimagelauncher
+cd 
+clear
+dmenu_run
+sudo mv anki-launcher-25.07.5-linux /opt/anki
+ls /opt/anki
+sudo ln -s /opt/anki/anki /usr/local/bin/anki\
+
+/opt/anki/anki
+clear
+v /opt/anki/anki
+nvim /opt/anki/anki.desktop
+sudo ln -s /opt/anki/anki /usr/local/bin/anki\
+
+clear
+sudo update-desktop-database\
+
+sudo pacman -S mpv
+clear
+wifi
+wifi
+v temp
+nvim temp
+sudo pacman -S redshift
+clear
+man redshift
+nvim
+nvim temp
+v temp
+nvim temp
+v .xinitrc
+nvim .xinitrc
+celar
+clear
+redshift -l 29.3428:79.4837
+wifi
+lf
+man lf grep
+man lf
+lf
+ls Downloads/„Åø„ÇÉ≥„Å™„ÅÆÊÉ∑•ÊÉº¨Ë™Éæ\ ÂÉ®ÉΩÁ¥É∫I\ Á¨¨2ÁÉ©É®\ ÁøªË®≥„É£ªÊÉ∂ÉßÊ≥ÉµËß£Ë™¨\ „É£≠„É£º„É£ÉæÂ≠É∑ÁÉ©É®„ÄÉ∞ËÉ´±Ë™Éæ„ÄÉ±\ Minna\ no\ Nihongo\ Shokyu\ I\ Dai\ 2-Han\ Honyaku\ Bunpo\ Kaisetsu\ Romaji-Ban\ \(Eigo\).\ Minna\ no‚Ä¶\ ‚ÉæÉ∂\ „Çπ„É£™„É£º„Ç®„É£º...\ \(Z-Library\).pdf
+brightnessctl set 200
+brightnessctl set 300
+brightnessctl set 100
+xbacklight
+duso systemctl reboot --firmware-setup
+sudo systemctl reboot --firmware-setup
+xrandr --output eDP-1 --off
+clear
+sudo nvim /etc/default/grub
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+sudo systemctl reboot --firmware-setup
+clear
+xrandr | grep " connected"
+xrandr --output HDMI-1 --auto --output eDP-1 --auto --same-as-HDMI-1\
+
+clear
+xrandr --output eDP-1 --off
+clear
+clear
+v .xinitrc
+nvim .xinitrc
+wifi
+clear
+wifi
+echo $EDITOR
+echo $VISUAL
+clear
+wifi
+clear
+which v
+nvim .config/shell/aliasrc
+clear
+v 
+v
+clear
+zsh
+clear
+v
+clear
+clear
+which v
+clear
+nvim .config/shell/aliasrc
+cear
+clear
+v
+clear
+zsh
+clear
+v
+fastfetch
+clear
+clear
+clear
+clear
+xinput set-prop 15 148 0 1 0 -1 0 1 0 0 1
+clear
+man redshift 
+xset dpms force off
+clear
+sudo pacman -S libreoffice-still
+cd dev/suckless/slock
+clear
+v config.h
+v config.mk
+clear
+sudo make install
+clear
+slock
+sudo pacman -S libreoffice-calc
+status redshift
+redshift status
+clear
+btop
+clear
+redshift
+v .xinitrc
+clear
+v .config/QtProject.conf
+~/.local/bin/statusbar
+cd ..
+v dmenu-scripts
+clear
+clear
+clear
+cd ~/dev/suckless/slock/
+clear
+ls
+v config.h
+ curl -O https://tools.suckless.org/slock/patches/auto-timeout/slock-auto-timeout.1.5.diff
+patch < slock-auto-timeout.1.5.diff
+cat config.def.h.rej
+cat config.mk.rej
+clear
+sudo pacman -S arc-kde kvantum-theme-arc
+sudo pacman arc-gtk-theme
+sudo pacman -s arc-gtk-theme
+sudo pacman -S arc-gtk-theme
+nmcli device wifi rescan
+clear
+nmcli
+clear
+wifi
+clear
+v .local/bin/dmenu-scripts
+clear
+.local/bin/statusbar/sb-internet
+clear
+mpv
+pkill mpv
+clear
+mpv
+clear
+yay -S youtube-tui
+clear
+man zathurara
+man zathura
+youtube-tui
+youtube-tui help
+clear
+youtube-tui
+btop
+youtube-tui 
+~/.config/youtube-tui/main.yml
+v ~/.config/youtube-tui/main.yml
+clear
+youtube-tui
+pacman -Rns youtube-tui
+sudo pacman -Rns youtube-tui
+clear
+pip install yewtube
+pacman -S python-yewtube
+sudo pacman -S python-yewtube
+sudo pacman -S pipx
+sudo pacman -S python-pipx
+clear
+pipx yewtube
+pipx --verbose install yewtube
+yt
+clear
+yt
+clear
+pipx install git+https://github.com/mps-youtube/yewtube.git
+clear
+yt
+clear
+pip install --force-reinstall 'httpx<0.28'
+pipx install --force-reinstall 'httpx<0.28'
+pipx reinstall 'httpx<0.28'
+pipx install httpx
+clear
+y
+yt
+clear
+pipx runpip yewtube install --force-reinstall 'httpx<0.28'
+clear
+yt
+v .config/mps-youtube/config.json
+yt
+clear
+sudo pacman -S vlc
+clear
+vlc
+yt
+
+
+unzip
+unzip Downloads/skyfire_vlc_skin_by_rasvob_d7k6xkq.zip
+v Downloads/skyfire_vlc_skin_by_rasvob_d7k6xkq.zip
+clear
+clear
+clear
+mv ~/skyfire_v120.vlt .local/share/vlc/skins2/
+Vmkdir ~/skyfire_v120.vlt .local/share/vlc/skins2/
+mkdir ~/skyfire_v120.vlt .local/share/vlc/skins2/
+mv ~/skyfire_v120.vlt .local/share/vlc/skins2/
+yt
+clear
+mpv https://www.youtube.com/watch?v=g6I0ua8ZorU&list=RDg6I0ua8ZorU&start_radio=1&pp=oAcB
+mpv https://www.youtube.com/watch?v=g6I0ua8ZorU
+mpv https://www.youtube.com/watch?v=g6I0ua8ZorU
+mpv https://www.youtube.com/watch\?v=g6I0ua8ZorU
+sudo -H pip install --upgrade youtube-dl
+py -3 -m pip install youtube-dl
+pip3\x install youtube-dl
+pipx install youtube-dl
+pipx 0h
+pipx uninstall youtube-dl
+sudo pacman -S yt-dlp
+mpv https://www.youtube.com/watch\?v=g6I0ua8ZorU
+clear
+mpv -h
+mpv https://www.youtube.com/watch\?v=g6I0ua8ZorU --no-video 
+clear
+clear
+yt
+clear
+yt
+clear
+sudo pacman -S ytfzf
+clear
+ytfzf
+ytfzf help
+ytfzf --help
+ytfzf playing
+ytfzf -rii
+ytfzf --rii
+invidious_instance="https://vid.puffyan.us" ytfzf
+sudo pacman -Rns ytfzf
+clear
+yay -S yt-x-git
+yt-x
+yt-x
+sudo pacman -Rns yt-x
+sudo pacman -Rns yt-x-git
+clear
+yt
+yt
+clear
+mpv https://www.youtube.com/watch\?v=g6I0ua8ZorU --no-video 
+mpv https://www.youtube.com/watch\?v=g6I0ua8ZorU --no-video 
+yt
+clear
+fzf
+clear
+clear
+fzf --preview 
+fzf --preview nvim
+clear 
+sudo pacman -S bat
+clear
+bat
+clear
+v .zprofile
+v .config/zsh/.zshrc
+clear
+source zsh
+clear
+source .config/zsh/.zshrc
+clear
+fzf
+fzf .xinitrc 
+v .xinitrc 
+v .xinitrc 
+v .xinitrc 
+clear
+fzf --preview bat
+fzf --preview="bat --color=always {}"
+clear
+xinput set-prop 15 148 0 1 0 -1 0 1 0 0 1
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+reboot
+xinput set-prop 15 148 0 1 0 -1 0 1 0 0 1
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+xinput set-prop 15 148 0 1 0 -1 0 1 0 0 1
+4tXiVg86hk*F.3c
+nmcli restart
+clear
+systemctl nmcli restart
+systemctl restart nmcli
+clear
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+Applications/osu_6d06e9c8c0eb10a12cc2314fe955ea42.AppImage
+mpv https://hianime.pe/watch/my-teen-romantic-comedy-snafu-454?ep=9710
+mpv https://hianime.pe/watch/my-teen-romantic-comedy-snafu-454\?ep=9710
+yt-dlp https://hianime.pe/watch/my-teen-romantic-comedy-snafu-454?ep=9710
+yt-dlp https://hianime.pe/watch/my-teen-romantic-comedy-snafu-454\?ep=9710
+yt-dlp -F https://hianime.pe/watch/my-teen-romantic-comedy-snafu-454?ep=9710
+yt-dlp -F https://hianime.pe/watch/my-teen-romantic-comedy-snafu-454\?ep=9710
+nmtui
+nmtui
+fastfetch
+lsblk
+lsblk -f
+ls /
+/home/renn
+ls /home
+ba
+bat
+nmtui'\
+\
+'
+nmtui
+df
+clear
+df
+du
+clear
+pydf
+fdisk -l
+sudo pacman -Syu
+brightnessctl set 10
+brightnessctl set 4
+brightnessctl set 100
+brightnessctl set 10
+nvim
+clear
+what is this what th fuck
+clear
+cd
+clear
+fastfetch
+what is happening
+clear
+bash
+clear
+okay this is much better?
+clear
+fastfetch
+clear
+what is this
+clear
+clear
+clear
+ckear
+clear
+fastfetch
+nfejnfxijcnrefie
+clear
+sudo pacman -S mononoki
+sudo pacman -Ss mononoki
+sudo pacman -Ss ttf-mononoki-nerd
+sudo pacman -S ttf-mononoki-nerd
+clear
+clear
+clear
+what the fuck
+clear
+clear
+cd dev
+clear
+cd .
+cd..
+cd ..
+clear
+v .config/zsh/.zshrc
+source 
+source zsh
+man source
+zsh
+clear
+clear
+cd dev
+clear
+pwd
+clear
+ls
+clear
+mkdir newconfig
+clear
+cd newconfig
+clear
+\
+\
+git clone git://git.suckless.org/dwm\
+
+clear
+cd dwm
+clear
+cd ..
+cd ..
+rm -rf newconfig
+clear
+ls
+clear
+cd suckless
+clear
+cd st
+ls
+v config.h
+v config.h
+curl -O https://st.suckless.org/patches/anysize/st-anysize-20220718-baa9357.diff
+patch < st-anysize-20220718-baa9357.diff
+v x.c.rej
+bat x.c.rej
+cat x.c.rej
+v config.
+v config.h
+sudo make clean install
+v config.h
+sudo make clean install
+v config.h
+sudo make clean install
+curl -O https://st.suckless.org/patches/charoffsets/st-charoffsets-20220311-0.8.5.diff
+patch < st-charoffsets-20220311-0.8.5.diff
+v x.c
+v x.c
+v config.h
+v config.def.h
+v config.h
+sudo make clean install
+v config.h
+v x.c
+cat x.c
+clear
+cat x.c.rej
+clear
+clear
+
+
+clear
+jkf
+rcre
+c
+er
+er
+cecfast
+fastfetch 
+fcef
+c
+e
+ex
+cexre
+vfvfd
+vfvfd
+cd dev/suckless/st
+v x.c
+v config.h
+sudo make clean install
+v config.h
+sudo make clean install
+v config.h
+ls
+cat x.c.rej
+patch -R < st-anysize-20220718-baa9357.diff
+v x.c
+sudo make clean install
+bat Documents/token1
+cat Documents/token1
+clear
+fastfetch
+clear
+clear
+fastfetch
+clear
+fastfetch
+ls
+clear
+what
+clear
+fastfetch
+clear
+cd dev/suckless/st/
+clear
+ls
+v config.h
+make
+sudo make install
+clear
+clear
+nvim
+pacman -Ss SF
+clear
+pacman -Ss SF font
+clear
+cd Downloads
+clear
+git clone https://github.com/thelioncape/San-Francisco-family/tree/master/SF%20Mono
+git clone https://github.com/thelioncape/San-Francisco-family/
+https://github.com/thelioncape/San-Francisco-family/tree/master/SF%20Mono
+San-Francisco-family
+clear
+ls
+ls
+'SF Pro'
+clear
+ls
+rm -rf Windows\ compatible\ variants readme.md
+ls -a
+ls ~/.local/share/fonts
+ls ~/.local/share/fonts -a
+/usr/share/fonts
+ls
+ls Adwaita
+ls liberation -a
+cd ~/Downloads/San-Francisco-family/SF\ Mono
+ls
+rm -rf Windows\ compatible\ variants/ readme.md
+cd ..
+cp SF\ Mono /usr/share/fonts/
+cp -r SF\ Mono /usr/share/fonts/
+sudo cp -r SF\ Mono /usr/share/fonts/
+clear
+fc-cache
+clear
+fc-list
+clear
+fc-list SF
+clear 
+cd
+clear
+/usr/share/fonts
+ls
+cd SF\ Mono
+ls
+ls ../TTF
+cd ..
+clear
+ls
+mkdir opentype
+sudo mkdir opentype
+sudo mv SF\ Mono  opentype
+clear
+fc-cache
+clear
+fc-list SF
+clear
+sudo fc-cache -f -v
+clear
+fc-list SF
+clear
+fc-list SF\ Mono
+mv -r opentype/SF\ Mono opentype/SF_Mono
+mv  opentype/SF\ Mono opentype/SF_Mono
+sudo mv  opentype/SF\ Mono opentype/SF_Mono
+fc-cache -v -f
+clear
+fc-list SF
+fc-list SF\ Mono
+v dev/suckless/st
+cd dev/suckless/st
+sudo make clean install
+cd dev/suckless/st
+v 
+v config.h
+sudo make install
+v config.h
+make
+sudo make install
+v config.h
+clear
+fastfetch
+clear
+clear
+fastfetch
+clear
+cd dev/suckless/st
+clear
+make
+sudo make install
+clear
+fastfetch
+clear
+startx
+exit
+clear
+fastfetch
+clear
+v
+cd dev/suckless/dwm
+ls
+v config.h
+clear
+gsettings set org.gnome.desktop.interface font-name
+v config.h
+clear
+sudo make
+gsettings set org.gnome.desktop.interface font-name "SF Text, 12"
+clear
+sudo make install
+clear
+cd ../st
+clear
+v config.g
+v config.h
+clear
+sudo make clean install
+clear
+cd Downloads/San-Francisco-family/SF\ Pro
+ls
+clear
+cp . /usr/share/fonts/opentype
+cp -r . /usr/share/fonts/opentype
+sudo cp -r . /usr/share/fonts/opentype
+clear
+ls
+clear
+cd ..
+cd ~
+clear
+fc-cache -v -f
+clear
+fc-list SF
+fc-list SF\  
+fc-list SF\ Pro\ Text
+clear
+fastfetch
+v
+clear
+cd dev/suckless/dwm
+v config.h
+clear
+v
+sudo make install
+	clear
+gsettings set org.gnome.desktop.interface font-name "Monospace, 12"
+clear
+cd 
+clear
+sudo pacman -S mutt
+clear
+mkdir ~/.config/mutt
+sudo pacman -Rns mutt
+sudo pacman -S neomutt
+clear
+neomutt
+clear
+clear
+cd .config/mutt/
+ls
+v muttrc
+neomutt
+neomutt
+neomutt
+neomutt
+neomutt
+neomutt
+neomutt
+clear
+v .config/mutt/muttrc 
+clear
+v .config/mutt/muttrc 
+muttrc
+neomutt
+neomutt
+neomutt
+clear
+v .config/mutt/muttrc 
+neomutt
+v .config/mutt/muttrc 
+neomutt
+clear
+sudo pacman -S pass 
+clear
+pass
+gpg --full-gen-key
+gpg -k
+pass init renn@cock.li
+v Documents/gpg_key_or_something.txt
+clear
+passmenu
+clear
+sudo pacman -S calcure
+pipx install calcure
+clear
+cal
+clear
+calcure
+.config/calcure/config.ini
+v .config/calcure/config.ini
+C
+calcure
+v .config/calcure/config.ini
+calcure
+v .config/calcure/config.ini
+clear
+calcure
+cd .config/calcure
+l
+ls
+v events.csv
+v info.log
+v tasks.csv
+clear
+yt
+clear
+startx
+cd ~/dev/suckless/st
+cat st.c.rej
+v win.h.rej
+v win.h
+v v x.c
+v x.c
+sudo make clean install
+v x.c
+v st.c
+sudo make clean install
+yay -S spotify-tui
+clear
+cd dev/suckless/st
+curl -O https://st.suckless.org/patches/fix_ime/st-ime-20190202-3be4cf1.diff
+clear
+patch < st-ime-20190202-3be4cf1.diff
+v st.c
+cat win.h.rej
+cat x.c.rej
+clear
+cd
+cear
+cp -r Documents/fukube-dwm/.config/st/ ~/dev/suckless/st
+clear
+cd dev/suckless/st
+ls
+clear
+make
+cd ..
+rm -rf st
+cp -r ~/Documents/fukube-dwm/.config/st/ ~/dev/suckless/st
+cd st
+clear
+ls
+mpv --no-video https://music.youtube.com/watch?v=K1ul0zsUyXY&si=wQWVdX-W-Wc-hZwu
+mpv --no-video https://music.youtube.com/watch\?v=K1ul0zsUyXy&Si=wQWVdX-W-Wc-hZwu
+mpv --no-video https://music.youtube.com/watch\?v=K1ul0zsUyXy
+mpv --no-video https://youtube.com/watch\?v=K1ul0zsUyXy
+mpv --no-video https://music.youtube.com/watch\?v=K1ul0zsUyXY
+ls
+ls Pictures
+feh --bg-scale ~/Pictures/wallhaven-2e2xyx.jpg &\
+
+clear
+v
+pacman -Ss grub-customizer
+pacman -Ss grub
+v .xinitrc
+clear
+mpv --no-video https://www.youtube.com/watch?v=5l8VZEyNRH8
+mpv --no-video https://www.youtube.com/watch\?v=5l8VZEyNRH8
+mpv --no-audio https://www.youtube.com/watch?v=WTKGMsaI-KQ&list=RDWTKGMsaI-KQ&start_radio=1&t=1533s&pp=oAcB
+mpv --no-audio https://www.youtube.com/watch\?v=WTKGMsaI-KQ&list=RDWTKGMsaI-KQ&start_radio=1&t=1533s&pp=oAcB
+mpv --no-audio https://www.youtube.com/watch\?v=WTKGMsaI-KQ
+mpv --no-video https://www.youtube.com/watch\?v=WTKGMsaI-KQ
+ clear
+v
+calcure
+mpv --no-video https://www.youtube.com/watch\?v=WTKGMsaI-KQ
+calcure
+nmcli status
+clear
+nmcli
+clear
+nmtui
+nmtui
+clear
+mpv https://www.youtube.com/watch\?v=GGaE2WzVvUs
+clear
+man mpv
+man ytdl
+man yt-dl
+man yt-dlp
+yt-dlp -F
+yt-dlp -F https://www.youtube.com/watch?v=P3n8n0u3LHA&list=PLg9uYxuZf8x_A-vcqqyOFZu06WlhnypWj&index=2&pp=iAQB0gcJCccJAYcqIYzv
+yt-dlp -F https://www.youtube.com/watch\?v=P3n8n0u3LHA
+clear
+brightnessctl set 2
+brightnessctl set 10
+man unzip
+unzip Documents/times-new-roman-regular.zipvfv -d Documents/
+mkdir Documents/times-new-roman
+unzip Documents/times-new-roman-regular.zip -d Documents/times-new-roman
+cd Documents/times-new-roman
+ls
+la -a
+ls -a
+clear
+ls
+clear
+clear
+cd ..
+cp times-new-roman /usr/share/fonts/
+cp times-new-roman /usr/share/fonts/ -r
+sudo cp times-new-roman /usr/share/fonts/ -r
+clear
+fc-cache -v -f
+clear
+fzf
+mpv https://www.youtube.com/watch\?v=Gtu-r84xA2o
+mpv https://www.youtube.com/watch\?v=Gtu-r84xA2o --no-video
+mpv https://www.youtube.com/watch\?v=Gtu-r84xA2o --no-video
+mpv https://www.youtube.com/watch\?v=LF7AezBpqzg --no-video
+bluetoothctl
+bluetoothctl
+sudo pacman pulseaudio-bluetooth
+sudo pacman -S pulseaudio-bluetooth
+clear
+sudo pacman -S pipewirere-pulse
+sudo pacman -S pipewire-pulse
+clear
+bluetoothctl
+clear
+sudo pacman -S libspa-0.2-bluetooth
+bluetoothctl
+clear
+uname
+uname -r
+cat /sys/power/mem_sleep\
+
+clear
+lf /boot/grub/
+journalctl -b -1 | grep -iE 'rdrand|firmware|gpu|amdgpu|error|fail'\
+
+journalctl -b -1 | grep -iE 'rdrand|firmware|gpu|amdgpu|error|fail'
+lspci -k | grep -A2 VGA\
+
+clear
+lspci -k | grep -A2 VGA\
+
+visudo /etc/default/grub
+sudo nvim /etc/default/grub
+clear
+sudo grub-mkconfig -o /boot/grub/grub.cfg\
+
+ls
+lf
+cd Downloads
+ls
+mv annas-arch-83d3cd9e8333.pdf kokugo_Miyaji-Yutaka.pdf
+clear
+ls]
+clear
+zathura
+cd Downloads
+ls
+cd
+ls
+cd Downloads
+cp annas-arch-83d3cd9e8333.pdf kokugo_Miyaji-Yutaka.pdf
+clear
+dwmblocks
+clear
+fastfetch
+clear
+fastfetch
+clear
+fastfetch
+clear
+clear
+clear
+feh --bg-scale ~/Pictures/sushi.jpg &\
+
+clear
+v .xinitrc
+clear
+man nohup
+nohup zathura Documents/Books/OSTEP.pdf 
+clear
+ls
+mpv --no-video https://www.youtube.com/watch\?v=opoP-Jxqmig
+lf
+clear
+cd Pictures
+mkdir ISKCON_files
+ls ~/Documents/localsend
+calcure
+mpv --no-video https://www.youtube.com/watch\?v=opoP-Jxqmig
+mkdir Downloads/yomitan_dicts
+clear
+v .xinitrc
+ls /var/log
+cd /var/log
+ls
+ls -a
+ls audit
+ls audit -a
+ls btmp -a
+ls journal -a
+ls private -a
+sudo ls private -a
+clear
+v lastlog
+bat lastlog
+clear
+~/.local/share/xorg
+clear
+ls
+bat Xorg.0.log
+bat Xorg.1.log
+mpv --no-video https://www.youtube.com/watch\?v=opoP-Jxqmig
+bto
+btop
+picom
+clear
+v .config/picom/picom.conf 
+clear
+picom
+clear
+picom
+nohup picom
+v .xinitrc
+clear
+v .xinitrc
+v .config/picom/picom.conf 
+v .config/picom/picom.conf 
+clear
+setxkbmap -option "caps:escape"
+clear
+vi .xinitrc
+v .config/picom/picom.conf 
+clear
+sudo pacman -R nvim
+sudo pacman -R neovim
+sudo pacman -S bob
+sudo pacman -Syu
+clear
+sudo pacman -Syu
+sudo pacman -S bob
+clear
+clear
+bob list
+man bob
+clear
+cd ~/.config
+clear
+bob use nightly
+echo $ZDOTDIR
+clear
+nvim
+clear
+cd 
+nvim
+vi
+clear
+v
+\:q
+clear
+bob use nightly
+clear
+cd .config
+mv nvim nvim_ancient
+clear
+mkdir nvim
+cd nvim
+clear
+clear
+nvim
+vim
+~/.config/shell
+ls
+vi aliasrc
+clear
+vim
+cd ..
+v
+cd 
+cd .config
+ls
+cd zsh
+ls
+ls -a
+vi .zshrc
+vim
+zsh
+clear
+vim
+cd ~/.config/nvim
+clear
+vim
+nvim
+bob run nightly
+clear
+vi
+vim
+nvim
+bob installl nightly
+bob install nightly
+bob sync
+bob list
+nvim
+clear
+vim
+bob 
+bob run
+clear
+sudo pacman -S nvim
+bob list
+clear
+nvim
+bob use nightly
+clear
+nvim
+clear
+bob uninstall *
+bob uninstall 
+bob uninstall nightly
+sudo bob uninstall nightly
+bob run nightly
+bob use nightly
+bob use nightly --no-install
+export ZDOTDIR="$HOME/.config/zsh"\
+
+export ZDOTDIR="$HOME/.config/zsh"\
+
+bob use nightly --no-install
+zsh -c 'echo $ZDOTDIR'\
+
+bob doctor
+echo $XDG_CONFIG_HOME
+clear
+vim .zshenv
+vim .zshenv
+clear
+zsh
+clear
+clear
+v .config/picom/picom.conf 
+nvim .config/picom/picom.conf 
+clear
+sudo pacman -S lua-language-server
+cd .config/nvim
+ls
+cd ../nvim_ancient
+ls
+cd lua
+ls
+v ..
+cd ..
+nvim init.lu
+ls
+ls -a
+cd lua
+ls
+cd core
+ls
+nvim options.lua
+bob use nightly --no-install
+env -i zsh -c 'echo $ZDOTDIR'\
+
+clear
+mkdir -p ~/.local/bin\
+ln -sf "$(bob use nightly --bin)" ~/.local/bin/nvim\
+
+\
+ln -sf "$(bob use nightly)" ~/.local/bin/nvim\
+
+clear
+nvim
+clear
+sudo pacman -Rns nvim
+nvim
+sudo pacman -R nvim
+clear
+nvim
+bob list
+bob run nightly
+rm ~/.local/bin/nvim\
+
+clear
+which nvim\
+
+nvim
+pacman -R nvim
+which nvim\
+
+clear
+/usr/bin/nvim
+ls /usr/bin/nvim
+clear
+sudo pacman -R nvim
+which nvim\
+
+which nvim\
+ls -l /usr/bin/nvim\
+
+clear
+ls -l /usr/bin/nvim\
+
+pacman -Qo /usr/bin/nvim\
+
+clear
+sudo pacman -R neovim
+clear
+which nvim
+sudo pacman -Rns bob
+clear
+sudo pacman -S bob
+bob list
+which bob\
+
+clea
+rm -rf ~/.local/share/bob\
+
+clear
+bob
+bob list
+clear
+sudo pacman -Rns bob
+sudo pacman -S bob
+bob install nightly\
+bob use nightly\
+
+bob use nightly
+nvim
+clear
+ln -sf "$(bob use nightly)" ~/.local/bin/nvim\
+
+bob use nightly --bin
+readlink -f ~/.local/share/bob/nvim-bin/nvim\
+
+.local/share/bob/nvim-bin/nvim
+mkdir -p ~/.local/bin\
+ln -sf "$(readlink -f ~/.local/share/bob/nvim-bin/nvim)" ~/.local/bin/nvim\
+
+clear
+nvim
+nvim --version\
+
+clear
+clear
+cd .config/nvim
+clear
+nvim
+nvim
+clear
+nvim test.c
+nvim
+v
+nvim
+nvim
+clear
+nvim
+clear
+cd
+. config
+.config
+nvim shell/aliasrc
+source zsh/.zshrc
+clear
+cd .config/nvim
+ls
+clear
+cd ..
+fzf
+cd ..
+fzf
+sudo pacman -Ss clangd
+sudo pacman -Ss clang
+sudo pacman -Ss Clang
+clear
+clangd
+clear
+brightnessctl set 1
+clear
+mpv --no-videohttps://www.youtube.com/watch\?v=v1VEHzGwPmg\&list=RDv1VEHzGwPmg
+mpv --no-video https://www.youtube.com/watch\?v=v1VEHzGwPmg\&list=RDv1VEHzGwPmg
+mpv --no-video https://www.youtube.com/watch\?v=bQ9qLtPdAds\&list=RDbQ9qLtPdAds
+mpv --no-video https://www.youtube.com/watch\?v=imhmn4r0gic\&list=RDimhmn4r0gic\&start_radio=1&pp=oAcB
+                                                                                                                                                                                                    clear

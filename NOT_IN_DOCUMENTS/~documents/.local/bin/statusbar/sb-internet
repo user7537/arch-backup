@@ -1,0 +1,15 @@
+##!/bin/sh
+
+
+status=$(nmcli networking connectivity)
+
+if   [ "$status" = "full" ]; then echo "CONNECTED" 
+elif [ "$status" = "limited" ]; then echo "NO INTERNET" 
+elif [ "$status" = "none" ]; then echo "NOT CONNECTED"
+else echo "ERROR"
+
+fi
+case $BUTTON in 
+		1) notify-send "NMCLI" "nmcli -t -f NAME c show --active";;
+		3) nmtui;;
+esac

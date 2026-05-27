@@ -1,0 +1,10 @@
+[Default Applications]
+x-scheme-handler/discord-1216669957799018608=discord-1216669957799018608.desktop
+application/vnd.appimage=appimagelauncher.desktop
+application/zip=appimagekit_345847359dd4dc19f18fa5c7ac05c27c-osu_.desktop
+x-scheme-handler/readest=readest-handler.desktop
+
+[Added Associations]
+application/pdf=org.pwmt.zathura-pdf-mupdf.desktop;appimagekit_646ab37ff3a80a9cae314f7a9f122384-Readest.desktop;firefox.desktop;
+application/vnd.appimage=appimagelauncher.desktop;
+application/zip=appimagekit_345847359dd4dc19f18fa5c7ac05c27c-osu_.desktop;

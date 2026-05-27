@@ -1,0 +1,31 @@
+GnuPG needs to construct a user ID to identify your key.
+
+Real name: renn
+Email address: renn@cock.li
+Comment: Comment?
+You selected this USER-ID:
+    "renn (Comment?) <renn@cock.li>"
+
+Change (N)ame, (C)omment, (E)mail or (O)kay/(Q)uit? C
+Comment: Hi :D
+You selected this USER-ID:
+    "renn (Hi :D) <renn@cock.li>"
+
+Change (N)ame, (C)omment, (E)mail or (O)kay/(Q)uit? O
+We need to generate a lot of random bytes. It is a good idea to perform
+some other action (type on the keyboard, move the mouse, utilize the
+disks) during the prime generation; this gives the random number
+generator a better chance to gain enough entropy.
+We need to generate a lot of random bytes. It is a good idea to perform
+some other action (type on the keyboard, move the mouse, utilize the
+disks) during the prime generation; this gives the random number
+generator a better chance to gain enough entropy.
+gpg: directory '/home/renn/.gnupg/openpgp-revocs.d' created
+gpg: revocation certificate stored as '/home/renn/.gnupg/openpgp-revocs.d/FEDF014BB7B42C2AE629CED4150B3298F72E520F.rev'
+public and secret key created and signed.
+
+pub   ed25519 2025-08-02 [SC]
+      FEDF014BB7B42C2AE629CED4150B3298F72E520F
+uid                      renn (Hi :D) <renn@cock.li>
+sub   cv25519 2025-08-02 [E]
+

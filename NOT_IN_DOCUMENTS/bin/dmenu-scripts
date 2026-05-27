@@ -1,0 +1,13 @@
+#!/bin/bash
+
+chosen=$(printf "Bluetooth Options\nChange Audio Output\nShutdown\nSuspend\nReboot\nWi-Fi Rescan" | dmenu -b -i -p "Run:")
+
+case "$chosen" in
+  "Shutdown") systemctl poweroff ;;
+  "Reboot") systemctl reboot ;;
+  "Bluetooth Options") ~/.local/bin/other_scripts/bt-connect ;;
+  "Suspend") ~/.local/bin/suspend_lock.sh ;; 
+  "Wi-Fi Rescan") nmcli device wifi rescan;; 
+  "Change Audio Output") ~/.local/bin/other_scripts/audio_output_switch;;
+esac
+

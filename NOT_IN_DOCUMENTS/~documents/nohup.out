@@ -1,0 +1,1225 @@
+Fontconfig warning: using without calling FcInit()
+info: Opening plain database via sqlite backend.
+info: No plain database available. Continuing with sqlite database.
+● Video  --vid=1  (vp9 1920x1080 59.9401 fps) [default]
+● Audio  --aid=1  (aac 2ch 44100 Hz 134 kbps)
+File tags:
+ Date: 20250306
+ Uploader: Sylvan Franklin
+ Channel_URL: https://www.youtube.com/channel/UC04nROIJrY22Gl2aFqKcdqQ
+AO: [pipewire] 44100Hz stereo 2ch floatp
+VO: [gpu] 1920x1080 yuv420p
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr5---sn-qxaeen7e.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/617/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D44238470%3Bdur%3D504.053%3Bgir%3Dyes%3Bitag%3D303%3Blmt%3D1743948193489124/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/530F224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRgIhAIIUbM3MasCDd1YQifNlF4d33zEAkuKLhCAM1Tdb0UxcAiEA2ulMfNcI8uWvkoN23WP1zmv2woVsYB7Nex3U0FCJpQw%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAK5KkJTIpmUL6rw5UOn1JXaSorgwkaz4-8esrlpaWXVqAiAgitNzeEyR-CkPEUJDOzALvGJ8tsMuoJgmJB_iQR33BQ%3D%3D/playlist/index.m3u8/govp/slices%3D0-218,1973745-3080904/gosq/2/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:00 / 00:08:24 (0%) A-V: -0.000 Cache: 5.3s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.000 Cache: 5.3s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.038 Cache: 5.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.034 Dropped: 1 Cache: 5.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.115 Dropped: 2 Cache: 5.0s/1MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr4---sn-npoldn7y.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.115 Dropped: 2 Cache: 5.0s/1MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/234/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D8159194%3Bdur%3D504.105%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1743948186109640/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/5308224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRQIgVfWJYJsNVGOk7IRT0nJGA7mgA-o0HD7dGn2KLAx9pdMCIQDjoTJYbiMuki11SaBuTA3H7UJwXOHBIMkqArXXlfd9mQ%3D%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAL7p-ru4iYg0C_fwyxog5b_GvmQRatZBJfV68Tv6Sul3AiBI0yuxKs6ASgZvwXjPsg2h7vVXyGF1-BAZN8Bgq8RHog%3D%3D/playlist/index.m3u8/begin/11011/len/5506/goap/slices%3D0-722,163314-324900/gosq/2/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.115 Dropped: 2 Cache: 5.0s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.120 Dropped: 2 Cache: 5.0s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.121 Dropped: 2 Cache: 5.0s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.180 Dropped: 2 Cache: 4.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.210 Dropped: 2 Cache: 4.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.210 Dropped: 3 Cache: 4.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.433 Dropped: 3 Cache: 4.7s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.432 Dropped: 3 Cache: 4.6s/1MB
+
+Audio/Video desynchronisation detected! Possible reasons include too slow
+hardware, temporary CPU spikes, broken drivers, and broken files. Audio
+position will not match to the video (see A-V status field).
+Consider trying `--profile=fast` and/or `--hwdec=auto` as they may help.
+
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.432 Dropped: 3 Cache: 4.6s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.502 Dropped: 3 Cache: 4.6s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.507 Dropped: 3 Cache: 4.5s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.510 Dropped: 3 Cache: 4.5s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.592 Dropped: 4 Cache: 4.4s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.589 Dropped: 4 Cache: 4.4s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.592 Dropped: 5 Cache: 4.4s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.677 Dropped: 6 Cache: 4.3s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.673 Dropped: 6 Cache: 4.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.718 Dropped: 6 Cache: 4.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.910 Dropped: 6 Cache: 4.0s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.902 Dropped: 6 Cache: 4.0s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.960 Dropped: 6 Cache: 3.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.966 Dropped: 6 Cache: 3.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  0.973 Dropped: 7 Cache: 3.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.021 Dropped: 8 Cache: 3.8s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.021 Dropped: 9 Cache: 3.8s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.102 Dropped: 9 Cache: 3.7s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.113 Dropped: 10 Cache: 3.7s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.160 Dropped: 11 Cache: 3.6s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.150 Dropped: 12 Cache: 3.6s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.150 Dropped: 13 Cache: 3.6s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.287 Dropped: 13 Cache: 3.4s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.290 Dropped: 13 Cache: 3.4s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.340 Dropped: 13 Cache: 3.3s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.343 Dropped: 13 Cache: 3.3s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.353 Dropped: 14 Cache: 3.3s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.384 Dropped: 15 Cache: 3.3s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.384 Dropped: 16 Cache: 3.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.399 Dropped: 17 Cache: 3.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.418 Dropped: 17 Cache: 3.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.426 Dropped: 17 Cache: 3.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.451 Dropped: 17 Cache: 3.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.451 Dropped: 18 Cache: 3.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.600 Dropped: 18 Cache: 3.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.598 Dropped: 18 Cache: 3.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.598 Dropped: 19 Cache: 4.4s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.736 Dropped: 19 Cache: 4.3s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.721 Dropped: 19 Cache: 4.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.744 Dropped: 20 Cache: 4.4s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.778 Dropped: 21 Cache: 4.5s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.792 Dropped: 22 Cache: 4.5s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.793 Dropped: 22 Cache: 4.6s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.851 Dropped: 22 Cache: 4.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.871 Dropped: 23 Cache: 5.1s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.897 Dropped: 24 Cache: 5.1s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  1.897 Dropped: 24 Cache: 6.0s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  2.093 Dropped: 24 Cache: 6.0s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  2.086 Dropped: 24 Cache: 5.9s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  2.151 Dropped: 25 Cache: 6.0s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  2.178 Dropped: 26 Cache: 6.1s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  2.188 Dropped: 26 Cache: 6.2s/1MB
+AV: 00:00:00 / 00:08:24 (0%) A-V:  2.257 Dropped: 26 Cache: 6.4s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.257 Dropped: 26 Cache: 6.4s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.262 Dropped: 26 Cache: 6.5s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.278 Dropped: 27 Cache: 6.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.293 Dropped: 28 Cache: 6.8s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.304 Dropped: 29 Cache: 6.8s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.304 Dropped: 30 Cache: 7.2s/2MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr5---sn-qxaeen7e.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.304 Dropped: 30 Cache: 7.2s/2MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/617/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D44238470%3Bdur%3D504.053%3Bgir%3Dyes%3Bitag%3D303%3Blmt%3D1743948193489124/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/530F224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRgIhAIIUbM3MasCDd1YQifNlF4d33zEAkuKLhCAM1Tdb0UxcAiEA2ulMfNcI8uWvkoN23WP1zmv2woVsYB7Nex3U0FCJpQw%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAK5KkJTIpmUL6rw5UOn1JXaSorgwkaz4-8esrlpaWXVqAiAgitNzeEyR-CkPEUJDOzALvGJ8tsMuoJgmJB_iQR33BQ%3D%3D/playlist/index.m3u8/govp/slices%3D0-218,3080905-3986866/gosq/3/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.304 Dropped: 30 Cache: 7.2s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.451 Dropped: 30 Cache: 7.2s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.439 Dropped: 30 Cache: 7.2s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.444 Dropped: 30 Cache: 7.2s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.471 Dropped: 31 Cache: 7.2s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.465 Dropped: 32 Cache: 7.1s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.488 Dropped: 33 Cache: 7.1s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.502 Dropped: 34 Cache: 7.1s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.535 Dropped: 34 Cache: 7.0s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.531 Dropped: 34 Cache: 7.0s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.594 Dropped: 35 Cache: 6.9s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.592 Dropped: 36 Cache: 6.9s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.592 Dropped: 37 Cache: 6.9s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.711 Dropped: 37 Cache: 6.8s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.709 Dropped: 37 Cache: 6.8s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.749 Dropped: 38 Cache: 6.7s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.750 Dropped: 39 Cache: 6.7s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.743 Dropped: 40 Cache: 6.7s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.767 Dropped: 41 Cache: 6.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.760 Dropped: 41 Cache: 6.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.755 Dropped: 42 Cache: 6.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.769 Dropped: 43 Cache: 6.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.761 Dropped: 44 Cache: 6.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.763 Dropped: 45 Cache: 6.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.837 Dropped: 46 Cache: 6.5s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.831 Dropped: 46 Cache: 6.5s/2MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr4---sn-npoldn7y.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.831 Dropped: 46 Cache: 6.5s/2MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/234/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D8159194%3Bdur%3D504.105%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1743948186109640/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/5308224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRQIgVfWJYJsNVGOk7IRT0nJGA7mgA-o0HD7dGn2KLAx9pdMCIQDjoTJYbiMuki11SaBuTA3H7UJwXOHBIMkqArXXlfd9mQ%3D%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAL7p-ru4iYg0C_fwyxog5b_GvmQRatZBJfV68Tv6Sul3AiBI0yuxKs6ASgZvwXjPsg2h7vVXyGF1-BAZN8Bgq8RHog%3D%3D/playlist/index.m3u8/begin/16517/len/5505/goap/slices%3D0-722,163314-486454/gosq/3/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.831 Dropped: 46 Cache: 6.5s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.903 Dropped: 47 Cache: 6.4s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.895 Dropped: 48 Cache: 6.4s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  2.896 Dropped: 49 Cache: 6.3s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.012 Dropped: 49 Cache: 6.2s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.023 Dropped: 49 Cache: 6.2s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.017 Dropped: 50 Cache: 6.2s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.017 Dropped: 51 Cache: 6.2s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.108 Dropped: 51 Cache: 6.1s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.102 Dropped: 51 Cache: 6.1s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.121 Dropped: 52 Cache: 6.0s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.121 Dropped: 53 Cache: 6.0s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.256 Dropped: 53 Cache: 5.9s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.248 Dropped: 53 Cache: 5.9s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.279 Dropped: 54 Cache: 5.8s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.288 Dropped: 55 Cache: 5.8s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.284 Dropped: 56 Cache: 5.8s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.308 Dropped: 57 Cache: 5.7s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.315 Dropped: 57 Cache: 5.7s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.311 Dropped: 58 Cache: 5.7s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.346 Dropped: 59 Cache: 5.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.335 Dropped: 60 Cache: 5.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.346 Dropped: 61 Cache: 5.6s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.433 Dropped: 61 Cache: 5.5s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.426 Dropped: 62 Cache: 5.5s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.460 Dropped: 62 Cache: 5.5s/2MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.452 Dropped: 63 Cache: 5.4s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.442 Dropped: 64 Cache: 5.4s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.481 Dropped: 65 Cache: 5.4s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.474 Dropped: 65 Cache: 5.4s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.469 Dropped: 66 Cache: 5.3s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.520 Dropped: 67 Cache: 5.3s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.527 Dropped: 68 Cache: 5.3s/1MB
+AV: 00:00:01 / 00:08:24 (0%) A-V:  3.556 Dropped: 68 Cache: 5.2s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.556 Dropped: 69 Cache: 5.2s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.731 Dropped: 69 Cache: 5.0s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.725 Dropped: 69 Cache: 5.0s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.782 Dropped: 70 Cache: 4.9s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.780 Dropped: 71 Cache: 4.9s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.780 Dropped: 72 Cache: 4.9s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.839 Dropped: 72 Cache: 4.8s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.830 Dropped: 73 Cache: 4.8s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.825 Dropped: 74 Cache: 4.8s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.852 Dropped: 75 Cache: 4.8s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.838 Dropped: 75 Cache: 4.8s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.842 Dropped: 76 Cache: 4.8s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.842 Dropped: 77 Cache: 4.8s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.940 Dropped: 77 Cache: 4.6s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.931 Dropped: 77 Cache: 4.6s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.956 Dropped: 78 Cache: 4.6s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.959 Dropped: 79 Cache: 4.6s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.964 Dropped: 80 Cache: 4.5s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.975 Dropped: 81 Cache: 4.5s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.977 Dropped: 81 Cache: 4.5s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.978 Dropped: 82 Cache: 4.5s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.989 Dropped: 83 Cache: 4.5s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.979 Dropped: 84 Cache: 4.5s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  3.982 Dropped: 85 Cache: 4.4s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.032 Dropped: 86 Cache: 4.4s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.026 Dropped: 86 Cache: 4.3s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.038 Dropped: 87 Cache: 4.3s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.042 Dropped: 88 Cache: 4.3s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.037 Dropped: 89 Cache: 4.3s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.026 Dropped: 90 Cache: 4.3s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.025 Dropped: 91 Cache: 4.2s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.017 Dropped: 92 Cache: 4.2s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.020 Dropped: 93 Cache: 4.2s/1MB
+AV: 00:00:02 / 00:08:24 (0%) A-V:  4.024 Dropped: 93 Cache: 4.2s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.012 Dropped: 94 Cache: 4.2s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.055 Dropped: 95 Cache: 4.2s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.045 Dropped: 96 Cache: 4.2s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.055 Dropped: 97 Cache: 4.1s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.058 Dropped: 97 Cache: 4.1s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.052 Dropped: 98 Cache: 4.1s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.044 Dropped: 99 Cache: 4.1s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.048 Dropped: 100 Cache: 4.1s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.049 Dropped: 101 Cache: 4.0s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.035 Dropped: 102 Cache: 4.0s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.030 Dropped: 103 Cache: 4.0s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.031 Dropped: 104 Cache: 4.0s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.073 Dropped: 105 Cache: 4.0s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.066 Dropped: 105 Cache: 3.9s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.086 Dropped: 106 Cache: 3.9s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.073 Dropped: 107 Cache: 3.9s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.067 Dropped: 108 Cache: 3.9s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.072 Dropped: 109 Cache: 3.9s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.065 Dropped: 110 Cache: 3.9s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.057 Dropped: 111 Cache: 3.9s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.058 Dropped: 112 Cache: 3.8s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.053 Dropped: 112 Cache: 3.8s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.057 Dropped: 113 Cache: 3.8s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.129 Dropped: 114 Cache: 3.7s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.123 Dropped: 114 Cache: 3.7s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.127 Dropped: 115 Cache: 3.7s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.125 Dropped: 116 Cache: 3.7s/1MB
+AV: 00:00:02 / 00:08:24 (1%) A-V:  4.123 Dropped: 117 Cache: 3.6s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.123 Dropped: 118 Cache: 3.6s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.115 Dropped: 119 Cache: 3.6s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.112 Dropped: 120 Cache: 3.6s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.110 Dropped: 121 Cache: 3.6s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.118 Dropped: 122 Cache: 3.6s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.117 Dropped: 122 Cache: 3.6s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.164 Dropped: 123 Cache: 3.5s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.151 Dropped: 124 Cache: 3.5s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.150 Dropped: 125 Cache: 3.5s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.155 Dropped: 126 Cache: 3.5s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.174 Dropped: 126 Cache: 3.4s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.162 Dropped: 127 Cache: 3.4s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.152 Dropped: 128 Cache: 3.4s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.159 Dropped: 129 Cache: 3.4s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.156 Dropped: 130 Cache: 3.4s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.150 Dropped: 131 Cache: 3.4s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.143 Dropped: 132 Cache: 3.3s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.205 Dropped: 133 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.197 Dropped: 133 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.218 Dropped: 134 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.210 Dropped: 135 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.199 Dropped: 136 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.214 Dropped: 137 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.208 Dropped: 138 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.197 Dropped: 139 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.213 Dropped: 140 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.206 Dropped: 140 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.200 Dropped: 141 Cache: 3.7s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.250 Dropped: 142 Cache: 3.7s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.245 Dropped: 143 Cache: 3.6s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.262 Dropped: 144 Cache: 3.7s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.251 Dropped: 144 Cache: 3.7s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.242 Dropped: 145 Cache: 3.7s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.265 Dropped: 146 Cache: 3.9s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.261 Dropped: 147 Cache: 3.9s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.247 Dropped: 148 Cache: 3.9s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.245 Dropped: 149 Cache: 3.9s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.249 Dropped: 150 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.236 Dropped: 151 Cache: 3.8s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.291 Dropped: 151 Cache: 3.9s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.280 Dropped: 152 Cache: 4.1s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.283 Dropped: 153 Cache: 4.1s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.283 Dropped: 154 Cache: 4.1s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.276 Dropped: 154 Cache: 4.2s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.279 Dropped: 155 Cache: 4.2s/1MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.290 Dropped: 156 Cache: 4.4s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.281 Dropped: 157 Cache: 4.4s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.270 Dropped: 158 Cache: 4.4s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.272 Dropped: 159 Cache: 4.5s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.268 Dropped: 160 Cache: 4.5s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.346 Dropped: 161 Cache: 4.8s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.339 Dropped: 161 Cache: 4.9s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.370 Dropped: 162 Cache: 5.2s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.371 Dropped: 163 Cache: 5.2s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.365 Dropped: 164 Cache: 5.2s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.386 Dropped: 165 Cache: 5.3s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.402 Dropped: 165 Cache: 5.4s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.393 Dropped: 166 Cache: 5.5s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.420 Dropped: 167 Cache: 5.5s/2MB
+AV: 00:00:03 / 00:08:24 (1%) A-V:  4.426 Dropped: 168 Cache: 5.5s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.425 Dropped: 169 Cache: 5.5s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.425 Dropped: 169 Cache: 5.8s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.530 Dropped: 169 Cache: 5.7s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.526 Dropped: 169 Cache: 5.7s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.533 Dropped: 170 Cache: 5.7s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.525 Dropped: 171 Cache: 5.7s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.525 Dropped: 172 Cache: 5.6s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.524 Dropped: 173 Cache: 5.6s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.517 Dropped: 174 Cache: 5.6s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.515 Dropped: 175 Cache: 5.6s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.511 Dropped: 176 Cache: 5.6s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.501 Dropped: 176 Cache: 5.6s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.507 Dropped: 177 Cache: 5.6s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.555 Dropped: 178 Cache: 5.9s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.548 Dropped: 179 Cache: 5.9s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.573 Dropped: 179 Cache: 6.1s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.573 Dropped: 180 Cache: 6.3s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.573 Dropped: 181 Cache: 6.3s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.583 Dropped: 182 Cache: 6.5s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.576 Dropped: 183 Cache: 6.7s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.583 Dropped: 183 Cache: 6.8s/2MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr5---sn-qxaeen7e.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.583 Dropped: 183 Cache: 6.8s/2MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/617/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D44238470%3Bdur%3D504.053%3Bgir%3Dyes%3Bitag%3D303%3Blmt%3D1743948193489124/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/530F224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRgIhAIIUbM3MasCDd1YQifNlF4d33zEAkuKLhCAM1Tdb0UxcAiEA2ulMfNcI8uWvkoN23WP1zmv2woVsYB7Nex3U0FCJpQw%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAK5KkJTIpmUL6rw5UOn1JXaSorgwkaz4-8esrlpaWXVqAiAgitNzeEyR-CkPEUJDOzALvGJ8tsMuoJgmJB_iQR33BQ%3D%3D/playlist/index.m3u8/govp/slices%3D0-218,3986867-4988785/gosq/4/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.583 Dropped: 183 Cache: 6.8s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.592 Dropped: 184 Cache: 7.3s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.578 Dropped: 185 Cache: 7.3s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.574 Dropped: 186 Cache: 7.3s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.637 Dropped: 187 Cache: 7.2s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.633 Dropped: 187 Cache: 7.2s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.638 Dropped: 188 Cache: 7.2s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.642 Dropped: 189 Cache: 7.2s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.643 Dropped: 190 Cache: 7.2s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.658 Dropped: 191 Cache: 7.1s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.682 Dropped: 191 Cache: 7.1s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.675 Dropped: 192 Cache: 7.1s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.669 Dropped: 193 Cache: 7.1s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.677 Dropped: 194 Cache: 7.1s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.672 Dropped: 195 Cache: 7.0s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.723 Dropped: 196 Cache: 7.0s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.715 Dropped: 196 Cache: 7.0s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.740 Dropped: 197 Cache: 6.9s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.742 Dropped: 198 Cache: 6.9s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.728 Dropped: 199 Cache: 6.9s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.759 Dropped: 200 Cache: 6.8s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.767 Dropped: 200 Cache: 6.8s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.761 Dropped: 201 Cache: 6.8s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.808 Dropped: 202 Cache: 6.8s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.808 Dropped: 203 Cache: 6.7s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.815 Dropped: 203 Cache: 6.7s/2MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr4---sn-npoldn7y.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.815 Dropped: 203 Cache: 6.7s/2MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/234/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D8159194%3Bdur%3D504.105%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1743948186109640/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/5308224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRQIgVfWJYJsNVGOk7IRT0nJGA7mgA-o0HD7dGn2KLAx9pdMCIQDjoTJYbiMuki11SaBuTA3H7UJwXOHBIMkqArXXlfd9mQ%3D%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAL7p-ru4iYg0C_fwyxog5b_GvmQRatZBJfV68Tv6Sul3AiBI0yuxKs6ASgZvwXjPsg2h7vVXyGF1-BAZN8Bgq8RHog%3D%3D/playlist/index.m3u8/begin/22022/len/5506/goap/slices%3D0-722,324901-486454/gosq/4/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.815 Dropped: 203 Cache: 6.7s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.815 Dropped: 204 Cache: 6.7s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  4.981 Dropped: 204 Cache: 6.5s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.046 Dropped: 205 Cache: 6.4s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.039 Dropped: 206 Cache: 6.4s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.031 Dropped: 207 Cache: 6.4s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.117 Dropped: 208 Cache: 6.3s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.125 Dropped: 208 Cache: 6.3s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.131 Dropped: 209 Cache: 6.3s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.198 Dropped: 210 Cache: 6.2s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.187 Dropped: 211 Cache: 6.2s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.225 Dropped: 211 Cache: 6.1s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.225 Dropped: 212 Cache: 6.1s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.329 Dropped: 212 Cache: 6.0s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.332 Dropped: 212 Cache: 6.0s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.355 Dropped: 213 Cache: 5.9s/2MB
+AV: 00:00:04 / 00:08:24 (1%) A-V:  5.388 Dropped: 214 Cache: 5.9s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.394 Dropped: 214 Cache: 5.9s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.380 Dropped: 215 Cache: 5.9s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.440 Dropped: 216 Cache: 5.8s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.469 Dropped: 216 Cache: 5.7s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.465 Dropped: 217 Cache: 5.7s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.450 Dropped: 218 Cache: 5.7s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.470 Dropped: 219 Cache: 5.7s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.470 Dropped: 220 Cache: 5.7s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.566 Dropped: 220 Cache: 5.6s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.565 Dropped: 220 Cache: 5.5s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.611 Dropped: 221 Cache: 5.5s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.611 Dropped: 222 Cache: 5.5s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.596 Dropped: 223 Cache: 5.5s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.673 Dropped: 224 Cache: 5.4s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.670 Dropped: 224 Cache: 5.4s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.665 Dropped: 225 Cache: 5.4s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.750 Dropped: 226 Cache: 5.3s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.747 Dropped: 226 Cache: 5.2s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.757 Dropped: 227 Cache: 5.2s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.757 Dropped: 228 Cache: 5.2s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.897 Dropped: 228 Cache: 5.1s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 228 Cache: 5.0s/2MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 5.0s/2MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 4.9s/2MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 5.1s/2MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 5.7s/2MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 6.0s/2MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 6.2s/2MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 6.8s/3MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 7.3s/3MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 7.6s/3MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 7.8s/3MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 8.1s/3MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 8.4s/3MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 8.6s/3MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 9.9s/3MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr5---sn-qxaeen7e.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 9.9s/3MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/617/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D44238470%3Bdur%3D504.053%3Bgir%3Dyes%3Bitag%3D303%3Blmt%3D1743948193489124/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/530F224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRgIhAIIUbM3MasCDd1YQifNlF4d33zEAkuKLhCAM1Tdb0UxcAiEA2ulMfNcI8uWvkoN23WP1zmv2woVsYB7Nex3U0FCJpQw%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAK5KkJTIpmUL6rw5UOn1JXaSorgwkaz4-8esrlpaWXVqAiAgitNzeEyR-CkPEUJDOzALvGJ8tsMuoJgmJB_iQR33BQ%3D%3D/playlist/index.m3u8/govp/slices%3D0-218,4988786-5981138/gosq/5/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 9.9s/3MB
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 10s/3MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr4---sn-npoldn7y.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 10s/3MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/234/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D8159194%3Bdur%3D504.105%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1743948186109640/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/5308224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRQIgVfWJYJsNVGOk7IRT0nJGA7mgA-o0HD7dGn2KLAx9pdMCIQDjoTJYbiMuki11SaBuTA3H7UJwXOHBIMkqArXXlfd9mQ%3D%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAL7p-ru4iYg0C_fwyxog5b_GvmQRatZBJfV68Tv6Sul3AiBI0yuxKs6ASgZvwXjPsg2h7vVXyGF1-BAZN8Bgq8RHog%3D%3D/playlist/index.m3u8/begin/27528/len/5505/goap/slices%3D0-722,324901-647991/gosq/5/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+(Paused) AV: 00:00:05 / 00:08:24 (1%) A-V:  5.901 Dropped: 229 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.008 Dropped: 229 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.995 Dropped: 229 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  5.996 Dropped: 230 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.048 Dropped: 231 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.049 Dropped: 232 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.047 Dropped: 233 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.077 Dropped: 233 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.063 Dropped: 234 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.146 Dropped: 235 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.162 Dropped: 235 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.196 Dropped: 236 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.193 Dropped: 237 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.190 Dropped: 238 Cache: 10s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.213 Dropped: 239 Cache: 10.0s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.204 Dropped: 239 Cache: 10.0s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.194 Dropped: 240 Cache: 10.0s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.206 Dropped: 241 Cache: 10.0s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.206 Dropped: 242 Cache: 9.9s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.194 Dropped: 243 Cache: 9.9s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.217 Dropped: 244 Cache: 9.9s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.300 Dropped: 245 Cache: 9.8s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.290 Dropped: 245 Cache: 9.8s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.319 Dropped: 246 Cache: 9.7s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.314 Dropped: 247 Cache: 9.7s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.311 Dropped: 248 Cache: 9.7s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.326 Dropped: 249 Cache: 9.7s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.324 Dropped: 249 Cache: 9.7s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.330 Dropped: 250 Cache: 9.7s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.339 Dropped: 251 Cache: 9.6s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.334 Dropped: 252 Cache: 9.6s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.336 Dropped: 253 Cache: 9.6s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.388 Dropped: 254 Cache: 9.5s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.382 Dropped: 254 Cache: 9.5s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.401 Dropped: 255 Cache: 9.5s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.392 Dropped: 256 Cache: 9.5s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.380 Dropped: 257 Cache: 9.5s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.392 Dropped: 258 Cache: 9.5s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.387 Dropped: 259 Cache: 9.4s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.376 Dropped: 260 Cache: 9.4s/3MB
+AV: 00:00:05 / 00:08:24 (1%) A-V:  6.376 Dropped: 261 Cache: 9.4s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.379 Dropped: 261 Cache: 9.4s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.379 Dropped: 262 Cache: 9.4s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.438 Dropped: 263 Cache: 9.3s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.430 Dropped: 263 Cache: 9.3s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.444 Dropped: 264 Cache: 9.2s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.434 Dropped: 265 Cache: 9.2s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.426 Dropped: 266 Cache: 9.2s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.437 Dropped: 267 Cache: 9.2s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.428 Dropped: 268 Cache: 9.2s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.419 Dropped: 269 Cache: 9.2s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.426 Dropped: 270 Cache: 9.2s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.420 Dropped: 270 Cache: 9.2s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.417 Dropped: 271 Cache: 9.1s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.476 Dropped: 272 Cache: 9.5s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.466 Dropped: 273 Cache: 9.5s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.489 Dropped: 274 Cache: 9.6s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.483 Dropped: 274 Cache: 9.8s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.503 Dropped: 275 Cache: 9.9s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.510 Dropped: 276 Cache: 10s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.500 Dropped: 277 Cache: 10s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.512 Dropped: 278 Cache: 10s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.516 Dropped: 279 Cache: 10s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.511 Dropped: 279 Cache: 10s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.520 Dropped: 280 Cache: 10s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.581 Dropped: 281 Cache: 10s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.570 Dropped: 282 Cache: 10s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.590 Dropped: 282 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.585 Dropped: 283 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.573 Dropped: 284 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.588 Dropped: 285 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.575 Dropped: 286 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.563 Dropped: 287 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.574 Dropped: 288 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.563 Dropped: 288 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.565 Dropped: 289 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.606 Dropped: 290 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.594 Dropped: 291 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.605 Dropped: 292 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.597 Dropped: 292 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.586 Dropped: 293 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.591 Dropped: 294 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.591 Dropped: 295 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.578 Dropped: 296 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.575 Dropped: 297 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.574 Dropped: 298 Cache: 10s/3MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.565 Dropped: 299 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.607 Dropped: 300 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.600 Dropped: 300 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.615 Dropped: 301 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.607 Dropped: 302 Cache: 10s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.596 Dropped: 303 Cache: 11s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.610 Dropped: 304 Cache: 11s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.601 Dropped: 305 Cache: 11s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.590 Dropped: 306 Cache: 11s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.598 Dropped: 307 Cache: 11s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.586 Dropped: 307 Cache: 11s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.587 Dropped: 308 Cache: 11s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.638 Dropped: 309 Cache: 11s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.628 Dropped: 310 Cache: 11s/4MB
+AV: 00:00:06 / 00:08:24 (1%) A-V:  6.640 Dropped: 311 Cache: 11s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.634 Dropped: 311 Cache: 11s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.627 Dropped: 312 Cache: 11s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.645 Dropped: 313 Cache: 11s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.639 Dropped: 314 Cache: 11s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.632 Dropped: 315 Cache: 11s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.653 Dropped: 316 Cache: 11s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.649 Dropped: 316 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.655 Dropped: 317 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.712 Dropped: 318 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.705 Dropped: 319 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.724 Dropped: 320 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.710 Dropped: 320 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.719 Dropped: 321 Cache: 12s/4MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr5---sn-qxaeen7e.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.719 Dropped: 321 Cache: 12s/4MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/617/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D44238470%3Bdur%3D504.053%3Bgir%3Dyes%3Bitag%3D303%3Blmt%3D1743948193489124/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/530F224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRgIhAIIUbM3MasCDd1YQifNlF4d33zEAkuKLhCAM1Tdb0UxcAiEA2ulMfNcI8uWvkoN23WP1zmv2woVsYB7Nex3U0FCJpQw%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAK5KkJTIpmUL6rw5UOn1JXaSorgwkaz4-8esrlpaWXVqAiAgitNzeEyR-CkPEUJDOzALvGJ8tsMuoJgmJB_iQR33BQ%3D%3D/playlist/index.m3u8/govp/slices%3D0-218,5981139-6966833/gosq/6/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.719 Dropped: 321 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.733 Dropped: 322 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.722 Dropped: 323 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.739 Dropped: 324 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.751 Dropped: 325 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.737 Dropped: 325 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.755 Dropped: 326 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.823 Dropped: 327 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.819 Dropped: 327 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.839 Dropped: 328 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.832 Dropped: 329 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.824 Dropped: 330 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.844 Dropped: 331 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.838 Dropped: 332 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.830 Dropped: 332 Cache: 13s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.835 Dropped: 333 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.830 Dropped: 334 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.825 Dropped: 335 Cache: 12s/4MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr4---sn-npoldn7y.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.825 Dropped: 335 Cache: 12s/4MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/234/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D8159194%3Bdur%3D504.105%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1743948186109640/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/5308224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRQIgVfWJYJsNVGOk7IRT0nJGA7mgA-o0HD7dGn2KLAx9pdMCIQDjoTJYbiMuki11SaBuTA3H7UJwXOHBIMkqArXXlfd9mQ%3D%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAL7p-ru4iYg0C_fwyxog5b_GvmQRatZBJfV68Tv6Sul3AiBI0yuxKs6ASgZvwXjPsg2h7vVXyGF1-BAZN8Bgq8RHog%3D%3D/playlist/index.m3u8/begin/33033/len/5506/goap/slices%3D0-722,486455-647991/gosq/6/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.825 Dropped: 335 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.884 Dropped: 336 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.880 Dropped: 336 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.903 Dropped: 337 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (1%) A-V:  6.898 Dropped: 338 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.889 Dropped: 339 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.889 Dropped: 340 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.878 Dropped: 341 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.864 Dropped: 342 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.860 Dropped: 343 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.845 Dropped: 344 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.868 Dropped: 345 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.855 Dropped: 346 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.850 Dropped: 347 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.851 Dropped: 348 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.836 Dropped: 349 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.825 Dropped: 350 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.820 Dropped: 351 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.809 Dropped: 352 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.793 Dropped: 353 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.790 Dropped: 354 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.809 Dropped: 355 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.797 Dropped: 356 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.788 Dropped: 357 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.792 Dropped: 358 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.778 Dropped: 358 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.769 Dropped: 359 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.806 Dropped: 360 Cache: 12s/4MB
+AV: 00:00:07 / 00:08:24 (2%) A-V:  6.796 Dropped: 361 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.789 Dropped: 362 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.840 Dropped: 363 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.836 Dropped: 363 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.876 Dropped: 364 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.865 Dropped: 365 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.874 Dropped: 366 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.880 Dropped: 367 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.867 Dropped: 367 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.854 Dropped: 368 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.881 Dropped: 369 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.865 Dropped: 370 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.854 Dropped: 371 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.867 Dropped: 372 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.852 Dropped: 373 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.884 Dropped: 374 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.871 Dropped: 374 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.872 Dropped: 375 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.890 Dropped: 376 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.879 Dropped: 377 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.867 Dropped: 378 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.866 Dropped: 379 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.870 Dropped: 380 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.857 Dropped: 381 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.841 Dropped: 381 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.848 Dropped: 382 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.873 Dropped: 383 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.860 Dropped: 384 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.870 Dropped: 385 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.857 Dropped: 386 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.843 Dropped: 387 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.842 Dropped: 388 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.845 Dropped: 388 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.834 Dropped: 389 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.834 Dropped: 390 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.826 Dropped: 391 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.822 Dropped: 392 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.863 Dropped: 393 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.855 Dropped: 393 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.869 Dropped: 394 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.857 Dropped: 395 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.849 Dropped: 396 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.859 Dropped: 397 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.846 Dropped: 398 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.845 Dropped: 399 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.851 Dropped: 400 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.839 Dropped: 400 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.834 Dropped: 401 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.892 Dropped: 402 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.881 Dropped: 403 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.895 Dropped: 404 Cache: 11s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.896 Dropped: 404 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.894 Dropped: 405 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.898 Dropped: 406 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.905 Dropped: 407 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.890 Dropped: 408 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.877 Dropped: 409 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.890 Dropped: 410 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.877 Dropped: 410 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.914 Dropped: 411 Cache: 12s/4MB
+AV: 00:00:08 / 00:08:24 (2%) A-V:  6.905 Dropped: 412 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.894 Dropped: 413 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.903 Dropped: 414 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.895 Dropped: 415 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.884 Dropped: 416 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.885 Dropped: 416 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.888 Dropped: 417 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.887 Dropped: 418 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.876 Dropped: 419 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.872 Dropped: 420 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.894 Dropped: 421 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.885 Dropped: 421 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.885 Dropped: 422 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.892 Dropped: 423 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.888 Dropped: 424 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.875 Dropped: 425 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.870 Dropped: 426 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.872 Dropped: 427 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.866 Dropped: 428 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.858 Dropped: 429 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.856 Dropped: 429 Cache: 12s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.888 Dropped: 430 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.880 Dropped: 431 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.876 Dropped: 432 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.878 Dropped: 433 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.877 Dropped: 433 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.867 Dropped: 434 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.873 Dropped: 435 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.880 Dropped: 436 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.874 Dropped: 437 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.862 Dropped: 438 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.858 Dropped: 439 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.890 Dropped: 440 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.880 Dropped: 440 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.882 Dropped: 441 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.889 Dropped: 442 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.878 Dropped: 443 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.869 Dropped: 444 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.870 Dropped: 445 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.872 Dropped: 446 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.873 Dropped: 447 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.864 Dropped: 447 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.861 Dropped: 448 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.891 Dropped: 449 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.880 Dropped: 450 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.879 Dropped: 451 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.887 Dropped: 452 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.875 Dropped: 452 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.867 Dropped: 453 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.870 Dropped: 454 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.868 Dropped: 455 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.869 Dropped: 456 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.861 Dropped: 457 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.853 Dropped: 458 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.920 Dropped: 459 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.914 Dropped: 459 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.920 Dropped: 460 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.931 Dropped: 461 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.918 Dropped: 462 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.906 Dropped: 463 Cache: 13s/4MB
+AV: 00:00:09 / 00:08:24 (2%) A-V:  6.909 Dropped: 464 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.909 Dropped: 465 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.907 Dropped: 465 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.897 Dropped: 466 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.893 Dropped: 467 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.923 Dropped: 468 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.913 Dropped: 469 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.904 Dropped: 470 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.912 Dropped: 471 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.907 Dropped: 471 Cache: 13s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.896 Dropped: 472 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.898 Dropped: 473 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.897 Dropped: 474 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.894 Dropped: 475 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.881 Dropped: 476 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.871 Dropped: 477 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.900 Dropped: 478 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.889 Dropped: 478 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.878 Dropped: 479 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.890 Dropped: 480 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.881 Dropped: 481 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.867 Dropped: 482 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.865 Dropped: 483 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.868 Dropped: 484 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.857 Dropped: 485 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.849 Dropped: 486 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.838 Dropped: 487 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.865 Dropped: 487 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.851 Dropped: 488 Cache: 14s/4MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.859 Dropped: 489 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.846 Dropped: 490 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.830 Dropped: 491 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.832 Dropped: 492 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.836 Dropped: 493 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.826 Dropped: 493 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.814 Dropped: 494 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.815 Dropped: 495 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.800 Dropped: 496 Cache: 14s/5MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr5---sn-qxaeen7e.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.800 Dropped: 496 Cache: 14s/5MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/617/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D44238470%3Bdur%3D504.053%3Bgir%3Dyes%3Bitag%3D303%3Blmt%3D1743948193489124/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/530F224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRgIhAIIUbM3MasCDd1YQifNlF4d33zEAkuKLhCAM1Tdb0UxcAiEA2ulMfNcI8uWvkoN23WP1zmv2woVsYB7Nex3U0FCJpQw%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAK5KkJTIpmUL6rw5UOn1JXaSorgwkaz4-8esrlpaWXVqAiAgitNzeEyR-CkPEUJDOzALvGJ8tsMuoJgmJB_iQR33BQ%3D%3D/playlist/index.m3u8/govp/slices%3D0-218,6966834-7896439/gosq/7/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.800 Dropped: 496 Cache: 14s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.825 Dropped: 497 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.818 Dropped: 498 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.823 Dropped: 499 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.813 Dropped: 499 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.802 Dropped: 500 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.818 Dropped: 501 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.807 Dropped: 502 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.797 Dropped: 503 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.791 Dropped: 504 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.792 Dropped: 505 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.780 Dropped: 506 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.799 Dropped: 507 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.789 Dropped: 507 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.781 Dropped: 508 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.774 Dropped: 509 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.779 Dropped: 510 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.774 Dropped: 511 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.766 Dropped: 512 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.765 Dropped: 513 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.759 Dropped: 514 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.757 Dropped: 515 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.774 Dropped: 515 Cache: 15s/5MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr4---sn-npoldn7y.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.774 Dropped: 515 Cache: 15s/5MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/234/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D8159194%3Bdur%3D504.105%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1743948186109640/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/5308224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRQIgVfWJYJsNVGOk7IRT0nJGA7mgA-o0HD7dGn2KLAx9pdMCIQDjoTJYbiMuki11SaBuTA3H7UJwXOHBIMkqArXXlfd9mQ%3D%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAL7p-ru4iYg0C_fwyxog5b_GvmQRatZBJfV68Tv6Sul3AiBI0yuxKs6ASgZvwXjPsg2h7vVXyGF1-BAZN8Bgq8RHog%3D%3D/playlist/index.m3u8/begin/38539/len/5505/goap/slices%3D0-722,486455-809679/gosq/7/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.774 Dropped: 515 Cache: 15s/5MB
+AV: 00:00:10 / 00:08:24 (2%) A-V:  6.784 Dropped: 516 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.787 Dropped: 517 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.784 Dropped: 518 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.774 Dropped: 519 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.761 Dropped: 520 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.777 Dropped: 520 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.770 Dropped: 521 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.764 Dropped: 522 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.775 Dropped: 523 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.778 Dropped: 524 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.789 Dropped: 525 Cache: 14s/5MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.829 Dropped: 525 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.820 Dropped: 526 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.809 Dropped: 527 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.821 Dropped: 528 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.821 Dropped: 529 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.811 Dropped: 529 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.801 Dropped: 530 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.798 Dropped: 531 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.798 Dropped: 532 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.801 Dropped: 533 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.788 Dropped: 534 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.809 Dropped: 535 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.794 Dropped: 535 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.792 Dropped: 536 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.804 Dropped: 537 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.793 Dropped: 538 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.781 Dropped: 539 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.782 Dropped: 540 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.784 Dropped: 541 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.777 Dropped: 542 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.764 Dropped: 543 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.762 Dropped: 543 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.798 Dropped: 544 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.785 Dropped: 545 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.786 Dropped: 546 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.790 Dropped: 547 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.777 Dropped: 548 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.775 Dropped: 549 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.777 Dropped: 550 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.779 Dropped: 551 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.767 Dropped: 552 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.764 Dropped: 553 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.802 Dropped: 554 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.789 Dropped: 554 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.789 Dropped: 555 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.793 Dropped: 556 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.788 Dropped: 557 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.777 Dropped: 558 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.767 Dropped: 559 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.767 Dropped: 560 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.764 Dropped: 561 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.756 Dropped: 562 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.749 Dropped: 563 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.778 Dropped: 563 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.770 Dropped: 564 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.766 Dropped: 565 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.772 Dropped: 566 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.762 Dropped: 567 Cache: 14s/4MB
+AV: 00:00:11 / 00:08:24 (2%) A-V:  6.752 Dropped: 568 Cache: 14s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.755 Dropped: 569 Cache: 14s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.762 Dropped: 569 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.746 Dropped: 570 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.732 Dropped: 571 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.737 Dropped: 572 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.769 Dropped: 573 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.761 Dropped: 574 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.749 Dropped: 574 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.756 Dropped: 575 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.756 Dropped: 576 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.744 Dropped: 577 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.735 Dropped: 578 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.727 Dropped: 579 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.726 Dropped: 580 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.722 Dropped: 581 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.714 Dropped: 582 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.773 Dropped: 582 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.761 Dropped: 583 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.767 Dropped: 584 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.767 Dropped: 585 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.757 Dropped: 585 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.743 Dropped: 586 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.750 Dropped: 587 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.749 Dropped: 588 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.736 Dropped: 589 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.724 Dropped: 590 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.719 Dropped: 591 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.743 Dropped: 592 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.737 Dropped: 592 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.733 Dropped: 593 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.730 Dropped: 594 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.730 Dropped: 595 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.716 Dropped: 596 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.710 Dropped: 597 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.701 Dropped: 598 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (2%) A-V:  6.696 Dropped: 599 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.688 Dropped: 600 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.681 Dropped: 601 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.710 Dropped: 601 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.694 Dropped: 602 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.691 Dropped: 603 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.692 Dropped: 604 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.689 Dropped: 605 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.678 Dropped: 606 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.664 Dropped: 607 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.671 Dropped: 608 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.667 Dropped: 608 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.653 Dropped: 609 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.651 Dropped: 610 Cache: 14s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.675 Dropped: 611 Cache: 14s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.658 Dropped: 612 Cache: 14s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.658 Dropped: 613 Cache: 14s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.658 Dropped: 614 Cache: 14s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.654 Dropped: 614 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.642 Dropped: 615 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.632 Dropped: 616 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.629 Dropped: 617 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.625 Dropped: 618 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.616 Dropped: 619 Cache: 13s/4MB
+AV: 00:00:12 / 00:08:24 (3%) A-V:  6.606 Dropped: 620 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.624 Dropped: 621 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.611 Dropped: 622 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.605 Dropped: 623 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.609 Dropped: 623 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.594 Dropped: 624 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.581 Dropped: 625 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.578 Dropped: 626 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.576 Dropped: 627 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.563 Dropped: 628 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.548 Dropped: 629 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.542 Dropped: 630 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.568 Dropped: 631 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.554 Dropped: 631 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.540 Dropped: 632 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.544 Dropped: 633 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.539 Dropped: 634 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.526 Dropped: 635 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.513 Dropped: 636 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.507 Dropped: 637 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.503 Dropped: 638 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.493 Dropped: 639 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.485 Dropped: 640 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.511 Dropped: 641 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.501 Dropped: 641 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.505 Dropped: 642 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.495 Dropped: 643 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.492 Dropped: 644 Cache: 13s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.500 Dropped: 645 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.489 Dropped: 646 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.478 Dropped: 647 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.488 Dropped: 648 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.494 Dropped: 648 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.489 Dropped: 649 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.489 Dropped: 650 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.581 Dropped: 650 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.567 Dropped: 650 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.579 Dropped: 651 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.566 Dropped: 652 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.549 Dropped: 653 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.548 Dropped: 654 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.540 Dropped: 655 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.541 Dropped: 656 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.529 Dropped: 657 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.515 Dropped: 658 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.512 Dropped: 659 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.540 Dropped: 660 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.531 Dropped: 660 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.523 Dropped: 661 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.524 Dropped: 662 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.528 Dropped: 663 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.517 Dropped: 664 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.505 Dropped: 665 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.505 Dropped: 666 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.504 Dropped: 667 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.501 Dropped: 668 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.496 Dropped: 668 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.536 Dropped: 669 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.522 Dropped: 670 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.525 Dropped: 671 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.525 Dropped: 672 Cache: 14s/4MB
+AV: 00:00:13 / 00:08:24 (3%) A-V:  6.531 Dropped: 672 Cache: 14s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.523 Dropped: 673 Cache: 14s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.528 Dropped: 674 Cache: 14s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.517 Dropped: 675 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.520 Dropped: 676 Cache: 14s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.510 Dropped: 677 Cache: 14s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.511 Dropped: 678 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.538 Dropped: 679 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.529 Dropped: 679 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.529 Dropped: 680 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.532 Dropped: 681 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.527 Dropped: 682 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.528 Dropped: 683 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.547 Dropped: 684 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.541 Dropped: 684 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.533 Dropped: 685 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.532 Dropped: 686 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.531 Dropped: 687 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.565 Dropped: 688 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.561 Dropped: 689 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.549 Dropped: 689 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.554 Dropped: 690 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.562 Dropped: 691 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.553 Dropped: 692 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.540 Dropped: 693 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.541 Dropped: 694 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.542 Dropped: 695 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.534 Dropped: 696 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.527 Dropped: 696 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.573 Dropped: 697 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.563 Dropped: 698 Cache: 15s/4MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.567 Dropped: 699 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.573 Dropped: 700 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.566 Dropped: 700 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.555 Dropped: 701 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.559 Dropped: 702 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.560 Dropped: 703 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.556 Dropped: 704 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.544 Dropped: 705 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.541 Dropped: 706 Cache: 15s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.577 Dropped: 707 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.565 Dropped: 707 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.556 Dropped: 708 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.562 Dropped: 709 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.566 Dropped: 710 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.551 Dropped: 711 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.545 Dropped: 712 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.543 Dropped: 713 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.540 Dropped: 714 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.528 Dropped: 715 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.525 Dropped: 716 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.552 Dropped: 716 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.543 Dropped: 717 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.542 Dropped: 718 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.530 Dropped: 719 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.528 Dropped: 720 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.516 Dropped: 721 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.511 Dropped: 722 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.513 Dropped: 723 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.502 Dropped: 723 Cache: 16s/5MB
+AV: 00:00:14 / 00:08:24 (3%) A-V:  6.489 Dropped: 724 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.484 Dropped: 725 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.513 Dropped: 726 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.498 Dropped: 727 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.495 Dropped: 728 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.499 Dropped: 729 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.489 Dropped: 730 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.476 Dropped: 730 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.481 Dropped: 731 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.484 Dropped: 732 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.479 Dropped: 733 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.465 Dropped: 734 Cache: 16s/5MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr4---sn-npoldn7y.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.465 Dropped: 734 Cache: 16s/5MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/234/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D8159194%3Bdur%3D504.105%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1743948186109640/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/5308224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRQIgVfWJYJsNVGOk7IRT0nJGA7mgA-o0HD7dGn2KLAx9pdMCIQDjoTJYbiMuki11SaBuTA3H7UJwXOHBIMkqArXXlfd9mQ%3D%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAL7p-ru4iYg0C_fwyxog5b_GvmQRatZBJfV68Tv6Sul3AiBI0yuxKs6ASgZvwXjPsg2h7vVXyGF1-BAZN8Bgq8RHog%3D%3D/playlist/index.m3u8/begin/44044/len/5506/goap/slices%3D0-722,647992-809679/gosq/8/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.465 Dropped: 734 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.462 Dropped: 735 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.493 Dropped: 736 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.482 Dropped: 736 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.476 Dropped: 737 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.499 Dropped: 738 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.490 Dropped: 739 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.478 Dropped: 740 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.482 Dropped: 741 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.467 Dropped: 742 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.456 Dropped: 743 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.461 Dropped: 744 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.451 Dropped: 744 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.478 Dropped: 745 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.467 Dropped: 746 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.463 Dropped: 747 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.455 Dropped: 748 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.451 Dropped: 749 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.455 Dropped: 750 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.445 Dropped: 750 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.434 Dropped: 751 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.437 Dropped: 752 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.430 Dropped: 753 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.420 Dropped: 754 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.445 Dropped: 755 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.432 Dropped: 756 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.429 Dropped: 757 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.431 Dropped: 757 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.429 Dropped: 758 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.423 Dropped: 759 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.424 Dropped: 760 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.410 Dropped: 761 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.394 Dropped: 762 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.404 Dropped: 763 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.389 Dropped: 764 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.405 Dropped: 765 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.398 Dropped: 765 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.384 Dropped: 766 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.387 Dropped: 767 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.386 Dropped: 768 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.378 Dropped: 769 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.364 Dropped: 770 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.359 Dropped: 771 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.356 Dropped: 772 Cache: 16s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.348 Dropped: 773 Cache: 15s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.334 Dropped: 774 Cache: 15s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.356 Dropped: 775 Cache: 15s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.346 Dropped: 775 Cache: 15s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.345 Dropped: 776 Cache: 15s/5MB
+AV: 00:00:15 / 00:08:24 (3%) A-V:  6.348 Dropped: 777 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.336 Dropped: 778 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.323 Dropped: 779 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.319 Dropped: 780 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.315 Dropped: 781 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.312 Dropped: 782 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.298 Dropped: 783 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.286 Dropped: 784 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.304 Dropped: 785 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.294 Dropped: 785 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.280 Dropped: 786 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.279 Dropped: 787 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.274 Dropped: 788 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.265 Dropped: 789 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.264 Dropped: 790 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.249 Dropped: 791 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.235 Dropped: 792 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.230 Dropped: 793 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.222 Dropped: 794 Cache: 15s/5MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.229 Dropped: 795 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.220 Dropped: 795 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.209 Dropped: 796 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.210 Dropped: 797 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.198 Dropped: 798 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.194 Dropped: 799 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.181 Dropped: 800 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.168 Dropped: 801 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.171 Dropped: 802 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.158 Dropped: 803 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.173 Dropped: 804 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.163 Dropped: 805 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.164 Dropped: 806 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.161 Dropped: 807 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.147 Dropped: 808 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.138 Dropped: 809 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.139 Dropped: 810 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.134 Dropped: 811 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.122 Dropped: 812 Cache: 15s/4MB
+[ffmpeg] https: Cannot reuse HTTP connection for different host: rr5---sn-qxaeen7e.googlevideo.com:-1 != rr10---sn-ci5gup-qxar.googlevideo.com:-1
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.122 Dropped: 812 Cache: 15s/4MB
+[ffmpeg/demuxer] hls: keepalive request failed for 'https://rr10---sn-ci5gup-qxar.googlevideo.com/videoplayback/id/0b5684c3ebc57fbc/itag/617/source/youtube/expire/1756636696/ei/uNGzaMe1ItOr9fwP9LvSgA0/ip/2401:4900:87fb:6cfd:3872:18c9:c916:6c22/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D44238470%3Bdur%3D504.053%3Bgir%3Dyes%3Bitag%3D303%3Blmt%3D1743948193489124/rqh/1/hls_chunk_host/rr10---sn-ci5gup-qxar.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/met/1756615096,/mh/xf/mm/31,26/mn/sn-ci5gup-qxar,sn-cvh76nl6/ms/au,onr/mv/m/mvi/10/pl/44/rms/au,au/initcwndbps/440000/bui/AY1jyLOVyAiBP8fQ4xuy3qiYJ7wUidI5rW2lzCZuGf-OrmWwl0hCd3R4Me-qETkcaEwjjzVk4d--M_DU/spc/l3OVKQ78zpf9Uk0_QPxcO3Avn9ldrl-ITgRABPAzW3bv38xPxFT_Lq3YhSihfRXv/vprv/1/playlist_type/DVR/txp/530F224/mt/1756614567/fvip/3/keepalive/yes/fexp/51552689,51565116,51565682,51580968/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,bui,spc,vprv,playlist_type/sig/AJfQdSswRgIhAIIUbM3MasCDd1YQifNlF4d33zEAkuKLhCAM1Tdb0UxcAiEA2ulMfNcI8uWvkoN23WP1zmv2woVsYB7Nex3U0FCJpQw%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAK5KkJTIpmUL6rw5UOn1JXaSorgwkaz4-8esrlpaWXVqAiAgitNzeEyR-CkPEUJDOzALvGJ8tsMuoJgmJB_iQR33BQ%3D%3D/playlist/index.m3u8/govp/slices%3D0-218,7896440-8843902/gosq/8/file/seg.ts' with error: 'Invalid argument' when opening url, retrying with new connection
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.122 Dropped: 812 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.109 Dropped: 813 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.125 Dropped: 813 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.162 Dropped: 814 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.150 Dropped: 815 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.146 Dropped: 816 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.153 Dropped: 816 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.140 Dropped: 817 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.129 Dropped: 818 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.131 Dropped: 819 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.131 Dropped: 820 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.117 Dropped: 821 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.105 Dropped: 822 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.100 Dropped: 823 Cache: 15s/4MB
+AV: 00:00:16 / 00:08:24 (3%) A-V:  6.130 Dropped: 824 Cache: 15s/4MB
+(Paused) AV: 00:00:16 / 00:08:24 (3%) A-V:  6.130 Dropped: 824 Cache: 15s/4MB
+(Paused) AV: 00:00:16 / 00:08:24 (3%) A-V:  6.130 Dropped: 824 Cache: 15s/5MB
+(Paused) AV: 00:00:16 / 00:08:24 (3%) A-V:  6.130 Dropped: 824 Cache: 16s/5MB
+Exiting... (Quit)
+XIO:  fatal IO error 4 (Interrupted system call) on X server ":0"
+      after 235 requests (235 known processed) with 0 events remaining.
+[H[2Jnohup: failed to run command 'clear!': No such file or directory
+Using method `randr'.
+Waiting for initial location to become available...
+Location: 29.34 N, 79.48 E
+Using method `randr'.
+Waiting for current location to become available...
+Location: 28.50 N, 77.54 E
+fuse: memory allocation failed
+squashfuse 0.5.2 (c) 2012 Dave Vasilevsky
+
+Usage: squashfuse [options] ARCHIVE MOUNTPOINT
+
+(null) options:
+    -o offset=N            offset N bytes into ARCHIVE to mount
+    -o subdir=PATH         mount subdirectory PATH of ARCHIVE
+    -o notify_pipe=PATH    named pipe that will receive 's' (success)
+                           or 'f' (failure) when the mountpoint is ready
+    -o timeout=N           idle N seconds for automatic unmount
+    -o uid=N               set file owner to uid N
+    -o gid=N               set file group to gid N
+
+FUSE options:
+    -h   --help            print help
+    -V   --version         print version
+    -d   -o debug          enable debug output (implies -f)
+    -f                     foreground operation
+    -s                     disable multi-threaded operation
+    -o clone_fd            use separate fuse device fd for each thread
+                           (may improve performance)
+    -o max_idle_threads    the maximum number of idle worker threads
+                           allowed (default: -1)
+    -o max_threads         the maximum number of worker threads
+fuse: memory allocation failed
+squashfuse 0.5.2 (c) 2012 Dave Vasilevsky
+
+Usage: squashfuse [options] ARCHIVE MOUNTPOINT
+
+(null) options:
+    -o offset=N            offset N bytes into ARCHIVE to mount
+    -o subdir=PATH         mount subdirectory PATH of ARCHIVE
+    -o notify_pipe=PATH    named pipe that will receive 's' (success)
+                           or 'f' (failure) when the mountpoint is ready
+    -o timeout=N           idle N seconds for automatic unmount
+    -o uid=N               set file owner to uid N
+    -o gid=N               set file group to gid N
+
+FUSE options:
+squashfuse 0.5.2 (c) 2012 Dave Vasilevsky
+
+Usage: squashfuse [options] ARCHIVE MOUNTPOINT
+
+(null) options:
+    -o offset=N            offset N bytes into ARCHIVE to mount
+    -o subdir=PATH         mount subdirectory PATH of ARCHIVE
+    -o notify_pipe=PATH    named pipe that will receive 's' (success)
+                           or 'f' (failure) when the mountpoint is ready
+    -o timeout=N           idle N seconds for automatic unmount
+    -o uid=N               set file owner to uid N
+    -o gid=N               set file group to gid N
+
+FUSE options:
+                           allowed (default: 10)
+    -h   --help            print help
+    -V   --version         print version
+    -d   -o debug          enable debug output (implies -f)
+    -f                     foreground operation
+    -s                     disable multi-threaded operation
+    -o clone_fd            use separate fuse device fd for each thread
+                           (may improve performance)
+    -o max_idle_threads    the maximum number of idle worker threads
+                           allowed (default: -1)
+    -o max_threads         the maximum number of worker threads
+                           allowed (default: 10)
+    -h   --help            print help
+    -V   --version         print version
+    -d   -o debug          enable debug output (implies -f)
+    -f                     foreground operation
+    -s                     disable multi-threaded operation
+    -o clone_fd            use separate fuse device fd for each thread
+                           (may improve performance)
+    -o max_idle_threads    the maximum number of idle worker threads
+                           allowed (default: -1)
+    -o max_threads         the maximum number of worker threads
+                           allowed (default: 10)Can't open squashfs image: Bad address
+
+
+Cannot mount AppImage, please check your FUSE setup.
+You might still be able to extract the contents of this AppImage 
+if you run it with the --appimage-extract option. 
+See https://github.com/AppImage/AppImageKit/wiki/FUSE 
+for more information
+execv error: No such file or directory
+Could not parse file "/home/renn/.local/share/applications/postman_trash.desktop": Key file contains unsupported encoding “UTF-8    ”
+/usr/lib/libatk-1.0.so.0
+/usr/lib/libatk-bridge-2.0.so.0
+/usr/lib/libcairo-gobject.so.2
+/usr/lib/libcairo.so.2
+/usr/lib/libgio-2.0.so.0
+/usr/lib/libglib-2.0.so.0
+/usr/lib/libgmodule-2.0.so.0
+/usr/lib/libgobject-2.0.so.0
+/usr/lib/libgthread-2.0.so.0
+/usr/lib/libjack.so.0
+/usr/lib/libpango-1.0.so.0
+/usr/lib/libpixman-1.so.0
+/usr/lib/libportaudio.so
+/usr/lib/librsvg-2.so.2
+/tmp/.mount_audacipLbDbE/bin/audacity: /tmp/.mount_audacipLbDbE/lib/libpcre2-8.so.0: no version information available (required by /usr/lib/libglib-2.0.so.0)
+[appimagelauncher-binfmt-bypass/lib] ERROR: child exited with code 11

@@ -1,0 +1,15 @@
+[ -x "$(command -v nvim)" ] && alias vim="nvim" && alias vimdiff="nvim -d"
+
+alias mkdir="mkdir -pv"
+alias cp='cp -iv'
+alias mv='mv -iv'
+alias rm='rm -vI'
+alias ls="ls -hN --color=auto --group-directories-first"
+alias grep="grep --color=auto"
+alias diff='diff --color=auto'
+alias ccat="highlight --out-format=ansi"
+alias ip="ip -color=auto"
+alias v="nvim"
+alias wifi="nmcli device wifi rescan"
+
+

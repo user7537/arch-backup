@@ -1,0 +1,21 @@
+#!/bin/sh
+
+BAT="/sys/class/power_supply/BAT0"
+if [ ! -d "$BAT" ]; then
+    printf "POWER"
+    exit
+fi
+
+capacity=$(cat "$BAT/capacity")
+status=$(cat "$BAT/status")
+
+if [ "$status" = "Charging" ]; then
+    printf "CHARGING %s%%\n" "$capacity"
+else
+    printf "DISCHARGING $capacity%%\n"
+fi
+
+# On clicking 
+case $BUTTON in
+	1) notify-send "Battery Info" "$(upower -i $(upower -e | grep BAT) | grep -E 'state|to\ full|to\ empty|percentage')" ;;
+esac
